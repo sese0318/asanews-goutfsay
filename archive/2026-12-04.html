@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>朝のダイジェスト 2026-12-04</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#26221c; --sub:#726a5e; --line:#e6e0d4;
+        --accent:#b3541e; --ai:#b3541e; --market:#2f6b4f; --world:#4a5a86; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1c1a16; --card:#26231e; --ink:#ece7dd; --sub:#a89e8e; --line:#3a352c;
+          --accent:#e0813f; --ai:#e0813f; --market:#6fb392; --world:#8fa3d9; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:'Noto Sans JP',sans-serif;
+       line-height:1.75; padding:24px 16px 64px; max-width:640px; margin:0 auto; }
+header { margin-bottom:24px; }
+.date { font-size:13px; color:var(--sub); letter-spacing:.08em; }
+h1 { font-size:22px; font-weight:700; margin:4px 0 8px; }
+.special { display:inline-block; background:var(--accent); color:#fff; font-size:12px;
+           font-weight:500; padding:2px 10px; border-radius:8px; margin-bottom:8px; }
+.hook { font-size:14px; color:var(--sub); border-left:3px solid var(--accent);
+        padding-left:12px; margin-top:8px; }
+.writer { font-size:12px; color:var(--sub); margin-top:8px; }
+.writer.alt { color:var(--accent); font-weight:500; }
+.fbnote { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:12px 16px; font-size:13px; color:var(--sub); margin:16px 0; }
+.market { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:6px 10px; font-size:12px; }
+.chip b { font-size:13px; }
+.up { color:#2e8b57; } .down { color:#c0392b; }
+h2 { font-size:14px; letter-spacing:.1em; color:var(--sub); margin:32px 0 12px;
+     text-transform:uppercase; }
+article { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:16px; margin-bottom:12px; border-left-width:4px; }
+article.ai { border-left-color:var(--ai); }
+article.market { border-left-color:var(--market); }
+article.world { border-left-color:var(--world); }
+article h3 { font-size:16px; font-weight:700; line-height:1.5; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:active { color:var(--accent); }
+.meta { font-size:12px; color:var(--sub); margin:4px 0 8px; display:flex; gap:8px;
+        align-items:center; flex-wrap:wrap; }
+.meta a { color:var(--sub); text-decoration:none; display:inline-flex; gap:4px;
+          align-items:center; }
+.fav { width:14px; height:14px; border-radius:3px; }
+.hero { width:100%; max-height:300px; object-fit:cover; border-radius:8px;
+        margin:8px 0; display:block; }
+.video { position:relative; padding-top:56.25%; margin:8px 0; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0;
+                border-radius:8px; }
+.twitter-tweet { margin:8px auto !important; }
+.badge { border:1px solid var(--line); border-radius:8px; padding:0 6px; font-size:11px; }
+.followup { background:var(--world); color:#fff; border:none; }
+.fire { letter-spacing:1px; }
+.summary { font-size:14px; }
+.fb { margin-top:48px; background:var(--card); border:1px solid var(--line);
+      border-radius:8px; padding:24px 16px; text-align:center; }
+.fb p { font-size:14px; margin-bottom:16px; }
+.fb-btns { display:flex; gap:8px; justify-content:center; margin-bottom:16px; }
+.fb-btns button { font-family:inherit; font-size:14px; padding:10px 14px; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+.fb-btns button.sel { border-color:var(--accent); background:var(--accent); color:#fff; }
+textarea { width:100%; min-height:72px; border:1px solid var(--line); border-radius:8px;
+  padding:10px; font-family:inherit; font-size:14px; background:var(--bg); color:var(--ink); }
+.fb-send { margin-top:8px; font-family:inherit; font-size:14px; padding:10px 24px;
+  border-radius:8px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.fb-done { color:var(--sub); font-size:13px; min-height:20px; margin-top:8px; }
+footer { margin-top:32px; text-align:center; font-size:12px; color:var(--sub); }
+footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="date">2026年12月4日（金）</div>
+  <h1>朝のダイジェスト</h1>
+  <div class="special">AIショック特集（OpenAI失速×暗号不安）</div>
+  <div class="hook">OpenAI失速の報道ひとつでAI株が世界同時に冷え込み、同じ日に「AIが暗号を破る」不安でビットコインも2年ぶりの安値まで沈んだ。AIの「弱さ」も「強さ」も売り材料になった、皮肉な一日だ。その裏で中国はロボットとの「恋愛」にまでルールを敷こうとしている。</div>
+  <div class="writer">✍️ Claudeが書いた</div>
+</header>
+
+<div class="market"><div class="chip"><b>S&amp;P500</b> 7,405.98 <span class="up">▲0.06%</span></div><div class="chip"><b>NASDAQ</b> 24,773.02 <span class="up">▲0.34%</span></div><div class="chip"><b>SOX</b> 10,002.29 <span class="up">▲3.9%</span></div><div class="chip"><b>日経平均</b> 59,944.73 <span class="down">▼2.7%</span></div><div class="chip"><b>ドル円</b> 160.68 <span class="up">▲0.06%</span></div></div>
+<h2>AI・ロボティクス</h2>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/news/article/2612/04/2000003711/" target="_blank" rel="noopener">Cloudflare、耐量子暗号への完全移行を2年前倒しし2027年末に</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/news/article/2612/04/2000003711/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003711/10013754/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Cloudflareは、全製品と社内インフラの耐量子暗号への完全移行を、従来計画より2年早い2027年末までに終えると発表した。理由として、AIによる暗号研究の進展と米政府機関の共同声明を挙げている。2027年初めには耐量子対応の電子証明書（Webサイトが本物であることを証明するデジタルの身分証）「MTC」の無償発行を始め、移行に伴うアップグレードも追加料金なしで提供する。NSAの要請やOpenAI・Googleなど8社の支持表明に続き、インターネット基盤を担う企業が具体的な期限を切ったことで、業界全体の移行が加速しそうだ。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/" target="_blank" rel="noopener">NVIDIAフアン氏、上院公聴会で信頼性を超党派から追及される　ウォーレン氏は刑事訴追を主張、トランプ氏も調査を支持</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">上院公聴会でNVIDIAのジェンスン・フアンCEOは、共和・民主両党の議員から追及を受けた。論点は中国へのチップ密輸、トランプ大統領との関係、元Megaspeed幹部との不倫などで、証言の信頼性が問われた。上院銀行委員会の民主党トップであるウォーレン議員は「議会に嘘をついた」と述べ、司法省への付託（捜査当局に事件として扱うよう正式に求めること）を同僚と協議する考えを示した。盟友とみられてきたトランプ氏も「強く厳しい」調査を支持すると表明している。一方Bloombergは、好調な業績を背景に投資家はこの騒動を今のところ材料視していないと伝えており、経営リスクが株価に織り込まれるかどうかが焦点になる。</p></article>
+<article class="ai"><h3><a href="https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/simp" target="_blank" rel="noopener">中国、人とロボットの「感情的な関係」を制限する新規定を提案</a></h3><div class="meta"><span class="badge">中文</span><a href="https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/simp" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.bbc.com&sz=32" alt="" loading="lazy"><span>引用元 BBC</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://ichef.bbci.co.uk/news/1200/branded_zhongwen/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国は、ヒューマノイドに関する強制性国家標準（守らなければ製品を販売できない、法的拘束力のある国の規格）の案を示した。案には、人間とロボットが感情的な関係を築くことを制限する内容が含まれる。海外報道によれば、ユーザーと「恋愛」しないよう設計することや、「ワンクリック」で操作できるボタンの搭載をメーカーに求めている。今週公表された倫理ガイドラインから一歩進み、義務的なルールにする動きで、世界最大のヒューマノイド市場で製品設計の前提が変わる可能性がある。コンパニオン用途を狙う企業にとっては、仕様と事業戦略の両方に響く話だ。</p></article>
+<article class="ai"><h3><a href="https://www.forbes.com/sites/johnkoetsier/2026/12/03/agilitys-digit-humanoid-robot-joins-the-air-force-to-inspect-aircraft/" target="_blank" rel="noopener">Agilityのヒューマノイド「Digit」、米空軍で航空機の点検業務に</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.forbes.com/sites/johnkoetsier/2026/12/03/agilitys-digit-humanoid-robot-joins-the-air-force-to-inspect-aircraft/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.forbes.com&sz=32" alt="" loading="lazy"><span>引用元 Forbes</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">Agility Roboticsのヒューマノイド「Digit」が米空軍に採用され、航空機の点検作業に投入される。報道では、Digitは約29kg（65ポンド）の重量を持ち上げられるとされる。物流倉庫での運用が中心だったヒューマノイドが、防衛分野の整備現場へ広がる事例になる。実際の現場業務での採用はPhysical AIの実用性を示す材料で、BizDevの観点では「どの業務から入るか」の参考になる。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener">Cognitionの評価額が780億ドルに　3カ月前の480億ドルから急伸</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">AIコーディングのCognitionが、評価額780億ドルで新たな大型調達を実施した。わずか3カ月前の評価額は480億ドルだった。同社によるとARR（年換算売上高。足元の月間売上をもとに1年分に換算した数字）は14億ドルのペースに達している。同じ日には、推論インフラのBasetenも評価額300億ドルで30億ドルを調達し、半年前から評価額を2倍以上に伸ばした。OpenAIの失速報道と同じタイミングで、AIの「勝ち組」と「苦戦組」の選別が進んでいることを示す対比として使える。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/" target="_blank" rel="noopener">Alibaba「Qwen4-35B-A3B」をオープンウェイトで公開　約3分の1のサイズで上位モデル並みとうたう</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/aiplus/article/ogp/2612/04/2000003731/10013823/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Alibaba Cloudは新モデル「Qwen4-35B-A3B」のウェイトを、Apache 2.0ライセンス（商用利用・改変・再配布を広く認める、制約の緩いオープンソースライセンス）で公開した。同社は、約3分の1のサイズで「Qwen3.8-Flash-Next」と同等の性能が出ると主張している。同じ日には富士通も、ほぼ同じ「35B A3B」構成の国産LLM「Kozuchi PHOTON」を発表した。小型で高性能なモデルが中国から自由なライセンスで出続けている流れは、エッジやロボットへの搭載を考えるPhysical AI企業にとって選択肢を広げる。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/business/articles/2612/04/news074.html" target="_blank" rel="noopener">AirTrunk、日本に約3兆円の新データセンター計画　政府戦略に基づき複数エリアに建設</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/business/articles/2612/04/news074.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://image.itmedia.co.jp/business/articles/2612/04/cover_news074.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に沿って、複数のエリアに建設する計画だ。AI株が揺れる中でも、日本ではデータセンターへの大型投資が続いている。電線や光ファイバーなど、国内の関連銘柄の需要見通しにもつながる話だ。</p></article>
+<h2>マーケット</h2>
+<article class="market"><h3><a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank" rel="noopener">OpenAI、年末の売上目標に届かずと報道　ネオクラウド・半導体株が急落しAI株安が世界に波及</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=32" alt="" loading="lazy"><span>引用元 CNBC</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://image.cnbcfm.com/api/v1/image/108260298-1777376883274-108260298-1770055713191-gettyimages-2255992809-boivin-notitle260116_npFWg.jpg?v=1779296408&amp;amp;w=1920&amp;amp;h=1080" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">WSJは、OpenAIが年末にかけて売上を伸ばそうと追い込みをかけているものの、社内目標を下回っていると報じた。これを受けてネオクラウドや半導体株が急落し、Bloombergによれば売りは世界のAI関連株に広がった。FuturismはOpenAIが資金調達にも苦戦していると伝えている。今週報じられた年450億ドル規模の現金流出見通しと合わせて、IPOを控えた同社の稼ぐ力に疑問符が付いた形だ。AI投資の「需要の源泉」とされてきた企業の失速は、半導体やデータセンター投資全体のシナリオを揺さぶる。半導体株やFANG+を持つ人にとっては今日いちばん重い材料だ。</p></article>
+<article class="market"><h3><a href="https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/" target="_blank" rel="noopener">ビットコインが約2年ぶり安値、5万ドルに迫る　「AIが暗号を破る」懸念で暗号資産市場は2兆ドル割れ</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.reuters.com/legal/government/fear-ai-could-break-encryption-sends-investors-chasing-quantum-safe-assets-2026-12-04/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.reuters.com&sz=32" alt="" loading="lazy"><span>引用元 Reuters</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><p class="summary">米テック大手が暗号に対するAIの脅威を警告したことを受け、ビットコインは約2年ぶりの安値に沈み、5万ドルに向けて下落した。ロイターによると暗号資産全体の時価総額も2兆ドルを割り込んだ。投資家は耐量子暗号（量子コンピュータでも解読されにくいよう設計された新しい暗号方式）に対応した資産へ資金を移しているという。ビットコインの所有権は公開鍵暗号（誰でも見られる「公開鍵」と本人だけが持つ「秘密鍵」の組み合わせで本人確認する仕組み）に支えられており、その前提が揺らぐ不安が価格を直撃した。暗号の安全性という技術の話が、そのまま資産価格を動かした象徴的な事例だ。</p></article>
+<article class="market"><h3><a href="https://www.reuters.com/jp/opinion/ETCAHH2QPBNFDF3JDOSJFMUTCQ-2026-12-03/" target="_blank" rel="noopener">日米財務相が会談し為替での連携を確認　それでも円は161円台、約4カ月ぶりの安値</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.reuters.com/jp/opinion/ETCAHH2QPBNFDF3JDOSJFMUTCQ-2026-12-03/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.reuters.com&sz=32" alt="" loading="lazy"><span>引用元 Reuters</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">片山財務相は3日夜、米財務長官とオンラインで会談し、為替をめぐる連携を確認した。会談後には「果断な措置を取る」と強調している。しかし4日の外国為替市場では円が一時1ドル=161円台まで下落し、約4カ月ぶりの円安水準となった。市場では、こうした口先介入（実際に通貨を売買せず、発言だけで相場の動きをけん制すること）の効き目が薄れているとの見方が出ている。年末に投機筋が円買いポジションを手じまえば、円安がさらに進むリスクも指摘される。円建てでオルカンやFANG+を積み立てている人にとって、評価額を押し上げる一方、実際の為替介入による急反転にも注意が要る局面だ。</p></article>
+<h2>世界の動き</h2>
+<article class="world"><h3><a href="https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress?WT.mc_id" target="_blank" rel="noopener">ビル・ゲイツ氏が議会へ公開書簡「AIはまもなく大半の仕事で人を上回り、多くの雇用を永久に消す」</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress?WT.mc_id" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.gatesnotes.com&sz=32" alt="" loading="lazy"><span>引用元 Gates Notes</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">ビル・ゲイツ氏は米議会に宛てた公開書簡で、AIがまもなく大半のタスクで人間を上回ると警告した。多くの雇用が恒久的に失われるとの見通しも示している。今週はサンダース上院議員がAIを「国家的緊急事態」と呼んでおり、雇用への影響をめぐる議論が政界で一気に熱を帯びている。テック界の大御所による踏み込んだ発言は、今後の規制や社会保障をめぐる議論の基準点になりそうだ。</p></article>
+<article class="world"><h3><a href="https://www.usnews.com/news/world/articles/2026-12-04/top-ally-distances-himself-from-lebanons-hezbollah-as-us-and-saudi-up-pressure" target="_blank" rel="noopener">レバノン・ヒズボラの主要な盟友が距離を置く　米国とサウジが圧力強化</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.usnews.com/news/world/articles/2026-12-04/top-ally-distances-himself-from-lebanons-hezbollah-as-us-and-saudi-up-pressure" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.usnews.com&sz=32" alt="" loading="lazy"><span>引用元 U.S. News &amp; World Report</span></a></div><p class="summary">ヒズボラ（レバノンを拠点とするイスラム教シーア派の武装組織・政治勢力）の主要な盟友が、同組織と距離を置く姿勢を見せた。背景には、米国とサウジアラビアによる圧力の強まりがある。ガザでのハマス武装解除に向けた動きが進むなか、中東の親イラン勢力をめぐる力関係が変わりつつあることを示す動きだ。ホルムズ海峡の緊張と並んで、原油価格を左右しうる地政学リスクとして押さえておきたい。</p></article>
+<div class="fb" id="fb">
+  <p>今朝のダイジェスト、どうだった？</p>
+  <div class="fb-btns">
+    <button onclick="rate(this,'good')">😊 良かった</button>
+    <button onclick="rate(this,'ok')">😐 普通</button>
+    <button onclick="rate(this,'bad')">🤔 イマイチ</button>
+  </div>
+  <textarea id="fbtext" placeholder="ひとことあれば（音声入力でもOK）"></textarea>
+  <br><button class="fb-send" onclick="sendText()">送信</button>
+  <div class="fb-done" id="fbdone"></div>
+</div>
+<footer><a href="./">過去のダイジェスト</a></footer>
+<script>
+var NTFY = "https://ntfy.sh", FB_TOPIC = "seika-news-fb-goutfsay", DATE = "2026-12-04";
+function post(payload, done) {
+  fetch(NTFY, { method: "POST",
+    body: JSON.stringify({ topic: FB_TOPIC, message: JSON.stringify(payload) }) })
+    .then(function(){ document.getElementById("fbdone").textContent = done; })
+    .catch(function(){ document.getElementById("fbdone").textContent = "送信に失敗、また後で"; });
+}
+function rate(btn, r) {
+  var btns = document.querySelectorAll(".fb-btns button");
+  for (var i = 0; i < btns.length; i++) btns[i].classList.remove("sel");
+  btn.classList.add("sel");
+  post({ date: DATE, rating: r }, "記録したよ、ありがとう");
+}
+function sendText() {
+  var t = document.getElementById("fbtext").value.trim();
+  if (!t) return;
+  post({ date: DATE, text: t }, "コメント送信したよ");
+  document.getElementById("fbtext").value = "";
+}
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
