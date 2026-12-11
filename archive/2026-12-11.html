@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>朝のダイジェスト 2026-12-11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#26221c; --sub:#726a5e; --line:#e6e0d4;
+        --accent:#b3541e; --ai:#b3541e; --market:#2f6b4f; --world:#4a5a86; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1c1a16; --card:#26231e; --ink:#ece7dd; --sub:#a89e8e; --line:#3a352c;
+          --accent:#e0813f; --ai:#e0813f; --market:#6fb392; --world:#8fa3d9; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:'Noto Sans JP',sans-serif;
+       line-height:1.75; padding:24px 16px 64px; max-width:640px; margin:0 auto; }
+header { margin-bottom:24px; }
+.date { font-size:13px; color:var(--sub); letter-spacing:.08em; }
+h1 { font-size:22px; font-weight:700; margin:4px 0 8px; }
+.special { display:inline-block; background:var(--accent); color:#fff; font-size:12px;
+           font-weight:500; padding:2px 10px; border-radius:8px; margin-bottom:8px; }
+.hook { font-size:14px; color:var(--sub); border-left:3px solid var(--accent);
+        padding-left:12px; margin-top:8px; }
+.writer { font-size:12px; color:var(--sub); margin-top:8px; }
+.writer.alt { color:var(--accent); font-weight:500; }
+.fbnote { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:12px 16px; font-size:13px; color:var(--sub); margin:16px 0; }
+.market { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:6px 10px; font-size:12px; }
+.chip b { font-size:13px; }
+.up { color:#2e8b57; } .down { color:#c0392b; }
+h2 { font-size:14px; letter-spacing:.1em; color:var(--sub); margin:32px 0 12px;
+     text-transform:uppercase; }
+article { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:16px; margin-bottom:12px; border-left-width:4px; }
+article.ai { border-left-color:var(--ai); }
+article.market { border-left-color:var(--market); }
+article.world { border-left-color:var(--world); }
+article h3 { font-size:16px; font-weight:700; line-height:1.5; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:active { color:var(--accent); }
+.meta { font-size:12px; color:var(--sub); margin:4px 0 8px; display:flex; gap:8px;
+        align-items:center; flex-wrap:wrap; }
+.meta a { color:var(--sub); text-decoration:none; display:inline-flex; gap:4px;
+          align-items:center; }
+.fav { width:14px; height:14px; border-radius:3px; }
+.hero { width:100%; max-height:300px; object-fit:cover; border-radius:8px;
+        margin:8px 0; display:block; }
+.video { position:relative; padding-top:56.25%; margin:8px 0; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0;
+                border-radius:8px; }
+.twitter-tweet { margin:8px auto !important; }
+.badge { border:1px solid var(--line); border-radius:8px; padding:0 6px; font-size:11px; }
+.followup { background:var(--world); color:#fff; border:none; }
+.fire { letter-spacing:1px; }
+.summary { font-size:14px; }
+.fb { margin-top:48px; background:var(--card); border:1px solid var(--line);
+      border-radius:8px; padding:24px 16px; text-align:center; }
+.fb p { font-size:14px; margin-bottom:16px; }
+.fb-btns { display:flex; gap:8px; justify-content:center; margin-bottom:16px; }
+.fb-btns button { font-family:inherit; font-size:14px; padding:10px 14px; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+.fb-btns button.sel { border-color:var(--accent); background:var(--accent); color:#fff; }
+textarea { width:100%; min-height:72px; border:1px solid var(--line); border-radius:8px;
+  padding:10px; font-family:inherit; font-size:14px; background:var(--bg); color:var(--ink); }
+.fb-send { margin-top:8px; font-family:inherit; font-size:14px; padding:10px 24px;
+  border-radius:8px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.fb-done { color:var(--sub); font-size:13px; min-height:20px; margin-top:8px; }
+footer { margin-top:32px; text-align:center; font-size:12px; color:var(--sub); }
+footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="date">2026年12月11日（金）</div>
+  <h1>朝のダイジェスト</h1>
+  
+  <div class="hook">NVIDIA主導で米株から1.9兆ドルが吹き飛び、日経平均も2200円超の急落と、マーケットに冷や水が浴びせられた一日だ。一方でAI業界では中国勢の格安モデルへの乗り換えやOpenAIの中国本土子会社設立など、米中の勢力図が大きくきしみ始めている。市場の波乱とフィジカルAIの最新動向をあわせて押さえておきたい。</div>
+  <div class="writer alt">✍️ Geminiが書いた（Claudeが使えなかった）</div>
+</header>
+
+<div class="market"><div class="chip"><b>S&amp;P500</b> 7,103.06 <span class="up">▲0.8%</span></div><div class="chip"><b>NASDAQ</b> 23,608.74 <span class="up">▲1.18%</span></div><div class="chip"><b>SOX</b> 9,134.88 <span class="up">▲3.87%</span></div><div class="chip"><b>日経平均</b> 59,814.04 <span class="up">▲0.77%</span></div><div class="chip"><b>ドル円</b> 161.3 <span class="up">▲0.13%</span></div></div>
+<h2>AI・ロボティクス</h2>
+<article class="ai"><h3><a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b" target="_blank" rel="noopener">安価な中国AIモデルへの大量移行がOpenAIとAnthropicの脅威に</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.wsj.com&sz=32" alt="" loading="lazy"><span>引用元 WSJ</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><p class="summary">WSJによると、コストの低い中国製AIモデルへの大規模な乗り換えが進んでおり、OpenAIとAnthropicの事業基盤が脅かされている。これまで最高峰のフロンティアモデルで市場をリードしてきた米国勢だが、実務の現場では価格競争力に優れる中国モデルを選ぶ動きが広がっているもようだ。APIの単価下落や顧客流出が続けば、巨額の計算資源へ投資を続ける米AI大手の収益構造そのものが問われかねない。</p></article>
+<article class="ai"><h3><a href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/" target="_blank" rel="noopener">OpenAI、中国本土で初の子会社を設立</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.reuters.com&sz=32" alt="" loading="lazy"><span>引用元 Reuters</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><p class="summary">ロイターによると、OpenAIが中国本土において初めてとなる子会社を設立した。米中間の技術対立や輸出管理が厳しさを増すなかでの現地法人設立は、同社のアジア展開における異例の節目と言える。安価な中国モデル勢が世界シェアを侵食し始めるなかで、同社が中国市場や現地エコシステムとどう向き合うのかが今後の焦点になりそうだ。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/" target="_blank" rel="noopener">Microsoft「MAI Code 2.1」、コーディング性能がGPT-6.2 Astra並みでコスト約10分の1</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003940/10014421/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">評価機関のArtificial Analysisは、MicrosoftのLLM「MAI Code 2.1」のコーディング性能がOpenAIの「GPT-6.2 Astra」と同等水準に達したと報告した。フロンティアモデルに並ぶ実力を備えながら、利用コストは約10分の1に抑えられている点が特徴だ。開発現場でAIコーディングの消費量が増え続けるなか、Microsoftが自社モデルで圧倒的なコスト優位を確立すれば、OpenAI依存からの脱却と開発者囲い込みが一気に進む可能性がある。</p></article>
+<article class="ai"><h3><a href="https://mlq.ai/news/anthropic-finds-text-safe-ai-models-fail-basic-safety-when-controlling-robots/" target="_blank" rel="noopener">テキスト上で安全なAIもロボット制御では基本安全に失敗、Anthropicが発見</a></h3><div class="meta"><span class="badge">EN</span><a href="https://mlq.ai/news/anthropic-finds-text-safe-ai-models-fail-basic-safety-when-controlling-robots/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=mlq.ai&sz=32" alt="" loading="lazy"><span>引用元 MLQ.ai</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://mlq.ai/media/news_images/anthropic-finds-text-safe-ai-models-fail-basic-safety-when-controlling-robots.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Anthropicの検証で、テキスト対話では安全と判定されたAIモデルであっても、ロボットを実際に制御させると基本的な安全要件を満たせないことが明らかになった。画面の中で完結するLLM向けのアライメントだけでは、物理空間で人や設備と接するフィジカルAIの事故を防ぎきれない現実が浮き彫りになっている。工場や家庭へのヒューマノイド導入が現実味を帯びるなか、物理環境を前提とした安全評価とガードレール（AIが危険な動作や不適切な判断をしないよう事前に設ける安全上の制限）の設計が導入拡大の前提条件となりそうだ。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener">米当局のAI「ソフト国有化」構想、研究者の機密取扱資格が障壁に</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1158432130.jpg?w=1024" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">TechCrunchによると、米政府当局はAI分野の緩やかな国家管理にあたるソフト国有化を検討しているものの、外国籍や薬物使用、型破りな生活習慣などが障壁となり、シリコンバレーの有力研究者にセキュリティクリアランス（国家機密を扱う業務に就くため、政府の厳格な身元調査を経て付与される資格）を出しにくい問題が浮上している。先端AIが国家安全保障の要となるにつれ、政府の厳格な審査基準と多国籍で自由なテック業界の文化との溝が鮮明になってきた。資格取得のハードルが人材の確保や研究速度の足かせになれば、米国のAI政策そのものの見直しを迫られかねない。</p></article>
+<article class="ai"><h3><a href="https://thebridge.jp/2026/12/panasonic-noble-machines" target="_blank" rel="noopener">パナソニックがCVC経由で米ヒューマノイド開発のNoble Machinesに出資、リコーも参画</a></h3><div class="meta"><span class="badge">JA</span><a href="https://thebridge.jp/2026/12/panasonic-noble-machines" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=thebridge.jp&sz=32" alt="" loading="lazy"><span>引用元 BRIDGE（ブリッジ）</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">パナソニックはCVC（事業会社が本業との相乗効果が見込めるスタートアップに投資するため設ける投資部門やファンド）を通じ、産業用ヒューマノイドを開発する米Noble Machinesへの出資を発表した。同日にはリコーも同社への出資を公表しており、フィジカルAIを活用した産業DXに向けて日本の大手製造業が相次いで連携へ動いた格好だ。人手不足が深刻化する生産現場の自動化に向け、自社開発にこだわらず米国の有望スタートアップと組む戦略が日本企業の間で定着しつつある。</p></article>
+<article class="ai"><h3><a href="http://www.cb.com.cn/index/show/jr/cv/cv135283742424" target="_blank" rel="noopener">中国、ロボット研究開発に倫理のレッドラインを設定　感情的交流と弱者保護が規制の焦点に</a></h3><div class="meta"><span class="badge">中文</span><a href="http://www.cb.com.cn/index/show/jr/cv/cv135283742424" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.cb.com.cn&sz=32" alt="" loading="lazy"><span>引用元 中国经营网</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">中国経営網によると、中国でロボットの研究開発をめぐる倫理面のレッドライン設定が進んでおり、人との感情的なやり取りや脆弱な立場の人の保護が規制の焦点となっている。先週報じられた人とロボットの感情的な関係を制限する新規定案に続く動きであり、当局が対人サービス向けロボットのルール整備を急いでいることがうかがえる。量産競争で先行する中国が安全や倫理の枠組みづくりでも先手を打てば、今後のヒューマノイド普及における国際基準の議論にも影響を与えそうだ。</p></article>
+<h2>マーケット</h2>
+<article class="market"><h3><a href="https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html" target="_blank" rel="noopener">NVIDIA主導で米国株が急落、ウォール街から1.9兆ドルが消失</a></h3><div class="meta"><span class="badge">EN</span><a href="https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=finance.yahoo.com&sz=32" alt="" loading="lazy"><span>引用元 Yahoo Finance</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://s.yimg.com/lo/mysterio/api/44b3366c1da27e2b2fb54ab234db109ef634d6e941b4115629016073305f7f09/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fd04e3736-dadd-4b04-a079-a531b0797394" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Yahoo Financeによると、NVIDIA株の下落が引き金となって米株式市場全体で売りが膨らみ、ウォール街の時価総額から計1.9兆ドルが失われた。決算報告書の提出延期や米議会での厳しい追及などNVIDIAを取り巻く不透明感が重なり、これまで相場を押し上げてきたAI関連株への警戒感が一気に噴き出した形だ。FANG+や半導体株を中心に積立投資を行う個人にとっても、AI相場の一極集中リスクを改めて意識させる調整局面となっている。</p></article>
+<article class="market"><h3><a href="https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16" target="_blank" rel="noopener">Broadcom、AI需要による増収を受け200億ドルの自社株買いを承認</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.wsj.com/business/earnings/broadcom-gets-20-billion-buyback-authorization-as-ai-demand-boosts-revenue-f6365c16" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.wsj.com&sz=32" alt="" loading="lazy"><span>引用元 WSJ</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">WSJによると、米半導体大手のBroadcomは旺盛なAI需要が売上高を押し上げたことを受け、200億ドル規模の自社株買い（企業が市場から自社の株式を買い戻し、1株あたりの価値を高める株主還元策）の枠を承認した。NVIDIAの混乱で半導体株全体が揺れるなか、決算への期待に応える形で業績の底堅さと積極的な株主還元を鮮明に示している。AIインフラ投資の恩恵が特定の一社にとどまらず業界全体に広がっているかを占ううえで、半導体投資家にとって安心材料となる発表だ。</p></article>
+<article class="market"><h3><a href="https://topics.smt.docomo.ne.jp/amp/article/yomiuri/business/yomiuri-20261211-GYT1T00179" target="_blank" rel="noopener">日経平均終値が2249円安の5万7564円、米株安と為替警戒のなか大幅下落</a></h3><div class="meta"><span class="badge">JA</span><a href="https://topics.smt.docomo.ne.jp/amp/article/yomiuri/business/yomiuri-20261211-GYT1T00179" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=topics.smt.docomo.ne.jp&sz=32" alt="" loading="lazy"><span>引用元 ｄメニューニュース</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://img.topics.smt.news.goo.ne.jp/picture/yomiuri/m_yomiuri-20261211-GYT1T00179.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">11日の東京株式市場で日経平均株価は2日ぶりに下落し、前日比2249円安の5万7564円で取引を終えた。同日の外国為替市場でも米利上げ観測を背景に円相場が一時1ドル161円台後半まで下落し、財務省幹部が過度な変動をけん制するなど為替介入への警戒感もくすぶっている。米ハイテク株の急落と為替の不安定さが重なって日本株にも強い売り圧力がかかっており、年末に向けたボラティリティ（価格の変動幅の大きさ）の高まりに注意が必要な地合いだ。</p></article>
+<h2>世界の動き</h2>
+<article class="world"><h3><a href="https://www.hindustantimes.com/world-news/bill-gates-sam-altman-meghan-markle-prince-harry-world-leaders-passport-data-exposed-in-major-security-breach-across-6-countries-report-101796962439627.html" target="_blank" rel="noopener">ビル・ゲイツ氏やサム・アルトマン氏、各国首脳のパスポート情報が6カ国にまたがる侵害で流出か</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.hindustantimes.com/world-news/bill-gates-sam-altman-meghan-markle-prince-harry-world-leaders-passport-data-exposed-in-major-security-breach-across-6-countries-report-101796962439627.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.hindustantimes.com&sz=32" alt="" loading="lazy"><span>引用元 Hindustan Times</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/photo-1760199789455-49098afd02f0_1796962742640_rYVi_1796962751019_WbwV_4ff06e04-a3f3-44a6-ab5d-694e4ddac7f4_AqsD.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Hindustan Timesによると、6カ国にまたがる大規模なセキュリティ侵害により、各国首脳やビル・ゲイツ氏、OpenAIのサム・アルトマン氏らのパスポート情報が流出したと報じられた。ナイジェリア当局も要人の渡航文書をめぐる大規模漏えいを確認しており、国際的な波紋が広がっている。AIの普及でサイバー攻撃の高度化が懸念されるなか、各国の政府機関や渡航管理システムが抱える脆弱性への対策強化が喫緊の課題となりそうだ。</p></article>
+<article class="world"><h3><a href="https://www.hindustantimes.com/world-news/us-news/trump-calls-netanyahu-s-exit-a-big-turn-for-israel-says-gadi-eisenkot-will-be-much-better-with-the-outside-world-101796996463037.html" target="_blank" rel="noopener">トランプ氏、ネタニヤフ氏退陣を「大きな転換」と評価しアイゼンコット氏の対外関係に期待</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.hindustantimes.com/world-news/us-news/trump-calls-netanyahu-s-exit-a-big-turn-for-israel-says-gadi-eisenkot-will-be-much-better-with-the-outside-world-101796996463037.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.hindustantimes.com&sz=32" alt="" loading="lazy"><span>引用元 Hindustan Times</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/trump_netanyahu_1759227105195_1759227105432_1796997311224_4JEp_be018c42-eb77-4788-b7f3-ee05602bb9bb_LEPw.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Hindustan Timesによると、トランプ米大統領はイスラエルのネタニヤフ氏の退陣について同国にとって大きな転換点になると語り、ガディ・アイゼンコット氏の方が国際社会とよりうまく向き合えるとの見解を示した。長年にわたりイスラエル政界を率いてきたネタニヤフ氏の退場は、緊張が続いてきた中東情勢の枠組みを大きく塗り替える出来事だ。米国の対中東外交やエネルギー供給の安定性を通じて世界の金融市場にも影響が及ぶため、新体制の対外姿勢が注視される。</p></article>
+<div class="fb" id="fb">
+  <p>今朝のダイジェスト、どうだった？</p>
+  <div class="fb-btns">
+    <button onclick="rate(this,'good')">😊 良かった</button>
+    <button onclick="rate(this,'ok')">😐 普通</button>
+    <button onclick="rate(this,'bad')">🤔 イマイチ</button>
+  </div>
+  <textarea id="fbtext" placeholder="ひとことあれば（音声入力でもOK）"></textarea>
+  <br><button class="fb-send" onclick="sendText()">送信</button>
+  <div class="fb-done" id="fbdone"></div>
+</div>
+<footer><a href="./">過去のダイジェスト</a></footer>
+<script>
+var NTFY = "https://ntfy.sh", FB_TOPIC = "seika-news-fb-goutfsay", DATE = "2026-12-11";
+function post(payload, done) {
+  fetch(NTFY, { method: "POST",
+    body: JSON.stringify({ topic: FB_TOPIC, message: JSON.stringify(payload) }) })
+    .then(function(){ document.getElementById("fbdone").textContent = done; })
+    .catch(function(){ document.getElementById("fbdone").textContent = "送信に失敗、また後で"; });
+}
+function rate(btn, r) {
+  var btns = document.querySelectorAll(".fb-btns button");
+  for (var i = 0; i < btns.length; i++) btns[i].classList.remove("sel");
+  btn.classList.add("sel");
+  post({ date: DATE, rating: r }, "記録したよ、ありがとう");
+}
+function sendText() {
+  var t = document.getElementById("fbtext").value.trim();
+  if (!t) return;
+  post({ date: DATE, text: t }, "コメント送信したよ");
+  document.getElementById("fbtext").value = "";
+}
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
