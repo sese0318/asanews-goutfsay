@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>朝のダイジェスト 2026-12-13</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#26221c; --sub:#726a5e; --line:#e6e0d4;
+        --accent:#b3541e; --ai:#b3541e; --market:#2f6b4f; --world:#4a5a86; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1c1a16; --card:#26231e; --ink:#ece7dd; --sub:#a89e8e; --line:#3a352c;
+          --accent:#e0813f; --ai:#e0813f; --market:#6fb392; --world:#8fa3d9; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:'Noto Sans JP',sans-serif;
+       line-height:1.75; padding:24px 16px 64px; max-width:640px; margin:0 auto; }
+header { margin-bottom:24px; }
+.date { font-size:13px; color:var(--sub); letter-spacing:.08em; }
+h1 { font-size:22px; font-weight:700; margin:4px 0 8px; }
+.special { display:inline-block; background:var(--accent); color:#fff; font-size:12px;
+           font-weight:500; padding:2px 10px; border-radius:8px; margin-bottom:8px; }
+.hook { font-size:14px; color:var(--sub); border-left:3px solid var(--accent);
+        padding-left:12px; margin-top:8px; }
+.writer { font-size:12px; color:var(--sub); margin-top:8px; }
+.writer.alt { color:var(--accent); font-weight:500; }
+.fbnote { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:12px 16px; font-size:13px; color:var(--sub); margin:16px 0; }
+.market { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:6px 10px; font-size:12px; }
+.chip b { font-size:13px; }
+.up { color:#2e8b57; } .down { color:#c0392b; }
+h2 { font-size:14px; letter-spacing:.1em; color:var(--sub); margin:32px 0 12px;
+     text-transform:uppercase; }
+article { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:16px; margin-bottom:12px; border-left-width:4px; }
+article.ai { border-left-color:var(--ai); }
+article.market { border-left-color:var(--market); }
+article.world { border-left-color:var(--world); }
+article h3 { font-size:16px; font-weight:700; line-height:1.5; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:active { color:var(--accent); }
+.meta { font-size:12px; color:var(--sub); margin:4px 0 8px; display:flex; gap:8px;
+        align-items:center; flex-wrap:wrap; }
+.meta a { color:var(--sub); text-decoration:none; display:inline-flex; gap:4px;
+          align-items:center; }
+.fav { width:14px; height:14px; border-radius:3px; }
+.hero { width:100%; max-height:300px; object-fit:cover; border-radius:8px;
+        margin:8px 0; display:block; }
+.video { position:relative; padding-top:56.25%; margin:8px 0; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0;
+                border-radius:8px; }
+.twitter-tweet { margin:8px auto !important; }
+.badge { border:1px solid var(--line); border-radius:8px; padding:0 6px; font-size:11px; }
+.followup { background:var(--world); color:#fff; border:none; }
+.fire { letter-spacing:1px; }
+.summary { font-size:14px; }
+.fb { margin-top:48px; background:var(--card); border:1px solid var(--line);
+      border-radius:8px; padding:24px 16px; text-align:center; }
+.fb p { font-size:14px; margin-bottom:16px; }
+.fb-btns { display:flex; gap:8px; justify-content:center; margin-bottom:16px; }
+.fb-btns button { font-family:inherit; font-size:14px; padding:10px 14px; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+.fb-btns button.sel { border-color:var(--accent); background:var(--accent); color:#fff; }
+textarea { width:100%; min-height:72px; border:1px solid var(--line); border-radius:8px;
+  padding:10px; font-family:inherit; font-size:14px; background:var(--bg); color:var(--ink); }
+.fb-send { margin-top:8px; font-family:inherit; font-size:14px; padding:10px 24px;
+  border-radius:8px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.fb-done { color:var(--sub); font-size:13px; min-height:20px; margin-top:8px; }
+footer { margin-top:32px; text-align:center; font-size:12px; color:var(--sub); }
+footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="date">2026年12月13日（日）</div>
+  <h1>朝のダイジェスト</h1>
+  <div class="special">フロンティアAI特集：加速か、減速か</div>
+  <div class="hook">OpenAIが新モデルと数学論文12本で押しまくる一方、Anthropicは自社の次期モデルの学習を止めてブレーキを踏んだ。同じ週にアクセルとブレーキが並ぶ、フロンティアAIの温度差が一番よく見える日だ。マーケットはFRBの利上げに日銀会合も控え、中銀ウィークの真っ只中にある。</div>
+  <div class="writer">✍️ Claudeが書いた</div>
+</header>
+
+<div class="market"><div class="chip"><b>S&amp;P500</b> 7,066.17 <span class="up">▲0.28%</span></div><div class="chip"><b>NASDAQ</b> 23,587.96 <span class="up">▲1.09%</span></div><div class="chip"><b>SOX</b> 9,167.84 <span class="up">▲4.24%</span></div><div class="chip"><b>日経平均</b> 57,564.61 <span class="down">▼3.76%</span></div><div class="chip"><b>ドル円</b> 161.56 <span class="up">▲0.29%</span></div></div>
+<h2>AI・ロボティクス</h2>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/news/article/2612/13/2000003981/" target="_blank" rel="noopener">Anthropic、AI研究自動化のリスク評価を「不確実」に引き上げ 次期モデルの学習を1月まで延期</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/news/article/2612/13/2000003981/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/news/article/ogp/2612/13/2000003981/10014552/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Anthropicは、AIによるAI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期フロンティアモデルの事前学習（大量のデータを読み込ませてAIの基礎能力を作る最初の工程）を1月まで延期すると発表した。同日には同社研究者らによる経済モデル分析も公開され、AIが後継AIを作る再帰的自己改善（AIが自分より賢いAIを作り、それがさらに賢いAIを作る、という連鎖）によって、2028年末までにAIの能力が急加速するとの予測を示した。競争が激しい中で、トップラボが安全性を理由に自社の開発スケジュールを遅らせるのは異例で、同じ週にOpenAIが新モデルを投入したのと対照的だ。「AIがAIを作る時代」をラボ自身が現実のリスクとして扱い始めた点で、業界の論点を一段引き上げるニュースといえる。</p></article>
+<article class="ai"><h3><a href="https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" target="_blank" rel="noopener">AI「数学戦争」勃発 OpenAIがリーマン予想を含む数学論文12本を公開し、Anthropicの証明主張に対抗</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=32" alt="" loading="lazy"><span>引用元 Scientific American</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://static.scientificamerican.com/dam/asset/6f1ec1b5-f62a-47dc-885a-7e63e791fffb/Circle-math.jpeg?m=1797120607.969&amp;w=1200" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Scientific Americanは、OpenAIがAnthropic側の数学的証明の主張を切り崩す動きに出て「数学戦争」が勃発したと報じた。The Defiantによれば、OpenAIはリーマン予想（素数の分布に関する160年以上未解決の超難問）に関する主張を含む12本のプレプリント（査読前に公開される論文の原稿）を一挙に公開している。先週はAnthropicの数学者がリーマン予想に続きABC予想の証明もXで示唆しており、今回は両社が「どちらが本物の数学的成果を出したか」を競う構図になった。一方でWSJは、世界一難しいとされる数学の授業で出された新問題をAIが解けなかったとも報じており、査読（専門家が論文の正しさを審査する手続き）を経るまで評価は割れそうだ。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/news/article/2612/12/2000003979/" target="_blank" rel="noopener">OpenAI「GPT-6.3 Astra」をリリース 動画・音声を直接理解、同料金で6.2の約3倍使える</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/news/article/2612/12/2000003979/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">OpenAIは最上位モデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応してマルチモーダル（文字だけでなく画像・音声・動画など複数の種類の情報をまとめて扱えること）化を進め、1日以上自律的に動き続けられる「Persistent mode」も導入した。標準速度ならChatGPTの同じ料金枠内で前世代の約3倍使え、API料金も据え置き、コーディングや専門業務、デザインの性能も高めたという。先週MicrosoftがGPT-6.2 Astra並みの性能を約10分の1のコストで出すモデルを出したばかりで、価格据え置きでの実質値下げは安価な競合への対抗策と読める。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">OpenAI、売上の伸びが大きく鈍化と報道</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">TechCrunchは、OpenAIの売上成長が大きく鈍化していると報じた。今週は安価な中国AIモデルへの大量移行がOpenAIやAnthropicの脅威になっているとの報道も出ており、高価格帯のフロンティアモデルで稼ぐビジネスモデルに逆風が吹いている構図だ。GPT-6.3 Astraで同料金のまま利用枠を約3倍にした判断も、この流れの中で見ると意味合いが変わってくる。巨額の評価額を前提に資金を集めてきたAIラボの収益力は、AI関連株全体のセンチメントにも直結する論点だ。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">OpenAI・Anthropicの元安全担当者ら、古巣の開発を抑える立法を議員に働きかけ</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">OpenAIとAnthropicの元安全性担当の社員らが、フロンティアAIの開発ペースを落とすための法整備を議員に求めている。ラボ内部の競争圧力によって、AIの安全性を確保する取り組みが損なわれてきたというのが彼らの主張だ。Anthropic自身がリスク評価を引き上げて学習を延期したのと同じタイミングで、「企業の自主規制では足りない」という声が元内部者から上がった形になる。AI規制の議論が、外部の批判者から当事者の証言へと移りつつあることを示す動きだ。</p></article>
+<article class="ai"><h3><a href="https://www.gasgoo.com/robot/news/70480853-%E5%B0%8F%E6%99%BA%E4%B8%80%E5%91%A8%E8%A6%81%E9%97%BB-%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E9%A2%86%E7%9B%8A%E5%B7%A5%E5%8E%82-%E5%B9%B2%E6%B4%BB-%E4%BA%86/" target="_blank" rel="noopener">中国ロボ週報：智元ロボットが領益智造の工場で稼働、它石智航は株式制改革を完了</a></h3><div class="meta"><span class="badge">中文</span><a href="https://www.gasgoo.com/robot/news/70480853-%E5%B0%8F%E6%99%BA%E4%B8%80%E5%91%A8%E8%A6%81%E9%97%BB-%E6%99%BA%E5%85%83%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%9B%E9%A2%86%E7%9B%8A%E5%B7%A5%E5%8E%82-%E5%B9%B2%E6%B4%BB-%E4%BA%86/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.gasgoo.com&sz=32" alt="" loading="lazy"><span>引用元 盖世汽车社区</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://imagecn.gasgoo.com/moblogo/News/160_110/2026/12/1111383335.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国の業界週報によると、智元ロボット（AgiBot）のロボットが電子部品大手・領益智造の工場に入り、実際の作業を始めた。先週報じられた半導体の封止・検査ラインへの投入に続く工場導入で、ヒューマノイドがデモから量産現場の「労働力」へ移る流れが中国で着実に進んでいる。また具身智能スタートアップの它石智航は股份制改造（有限会社を株式会社に組み替える手続きで、中国では上場準備の第一歩とされる）を完了した。中国ロボティクス企業の上場ラッシュがさらに続く可能性を示すシグナルとして、BizDev目線でも押さえておきたい。</p></article>
+<article class="ai"><h3><a href="https://36kr.jp/505198/" target="_blank" rel="noopener">中国のロボット売店「Zerith」、約200カ所に展開し数十億円を調達</a></h3><div class="meta"><span class="badge">JA</span><a href="https://36kr.jp/505198/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=36kr.jp&sz=32" alt="" loading="lazy"><span>引用元 36Kr Japan</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://36kr.jp/uploads/2026/12/v2_5d13eb2b669044459b847e1894a9d2cc@6221844_oswg3111386oswg3840oswg2022_img_png-scaled-kr36-a505199-g1-6d6e740229cef4f2aeed7ce6483236c3-e9cbfabdc6317e68.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国のZerithは、ロボットが商品を扱う無人売店を約200カ所に展開しており、数十億円規模の資金を調達した。狙うのは、自動販売機では扱いにくい商品の販売だという。ヒューマノイドのような汎用ロボットではなく、小売の特定業務に絞ったロボットで先に稼ぐ道を選んでいる点が特徴だ。フィジカルAIの収益化が「どの現場から始まるか」を考える上で、参考になる事例といえる。</p></article>
+<h2>マーケット</h2>
+<article class="market"><h3><a href="https://www.asahi.co.jp/webnews/pages/ann_000554042.html" target="_blank" rel="noopener">米FRB、政策金利を0.25%引き上げ 来年も2回分の利上げを見通す</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.asahi.co.jp/webnews/pages/ann_000554042.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.asahi.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ABCテレビ</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.asahi.co.jp/webnews/pages/img/000554042_640.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">米FRBはFOMCで政策金利（中央銀行が決める、世の中の金利の基準になる金利）を0.25%引き上げ、来年も2回分の利上げを見込む見通しを示した。今回はウォーシュ議長の下での会合として注目されていた。利上げ継続の姿勢は、金利上昇に弱いハイテク・グロース株にとって逆風になりやすい。NVIDIAの混乱で揺れた今週の米国株に、金融政策という別の重しが加わる形で、オルカンやFANG+の積立にも効いてくる話だ。</p></article>
+<article class="market"><h3><a href="https://finance.biggo.jp/news/c6194ed3-7bb3-490e-ae6e-93bd2cd4f55e" target="_blank" rel="noopener">日欧英が同時利上げへ、日銀は37年ぶりの年3回目を視野 円は161円台後半まで下落</a></h3><div class="meta"><span class="badge">JA</span><a href="https://finance.biggo.jp/news/c6194ed3-7bb3-490e-ae6e-93bd2cd4f55e" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=finance.biggo.jp&sz=32" alt="" loading="lazy"><span>引用元 BigGo ファイナンス</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://img.biggo.com/xI8Ep4duB_3oOQD88Z0pxDi5i_4I9w1WZCSxQ88ZZds/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL3N0b2NrX2xpYnJhcnlfY292ZXJzLzIwMjYtMTIvYzYxOTRlZDMtN2JiMy00OTBlLWFlNmUtOTNiZDJjZDRmNTVlXzE3OTcxMTEwMDFfZGVmYXVsdC53ZWJw.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">来週は日本・欧州・英国の中央銀行がそろって利上げに動く見通しで、日銀は37年ぶりとなる年3回目の利上げを視野に入れている。一方で円相場は一時161円台後半まで下落し、片山財務相は「果断な措置」に言及して為替介入への警戒が強まっている。日経は円安が5年続く中で介入の効果に限界が見え、2027年はさらに厳しい局面もありうると指摘する。来週は米PPIと植田総裁の会見が焦点で、利上げで円高に振れるかどうかが日本株と外貨建て資産の評価を左右する。</p></article>
+<article class="market"><h3><a href="https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/" target="_blank" rel="noopener">荒れた1週間を経て、来週はOracleとMicronの決算に注目</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.investors.com&sz=32" alt="" loading="lazy"><span>引用元 Investor&#x27;s Business Daily</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://www.investors.com/wp-content/uploads/2026/11/stock-bull-bear-finance-adobe.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Investor&#x27;s Business Dailyは、厳しい1週間を終えた米国株の次の焦点として、OracleとMicronの決算を挙げた。Reutersも、投資家は打撃を受けた週の後でハイテク決算に目を向けていると伝えている。Oracleは巨額のAIデータセンター投資、MicronはAI向けメモリ需要の試金石で、NVIDIAの決算報告延期で揺らいだAI投資への信頼を測る材料になる。半導体株を積み立てている立場なら、Micronのガイダンスは特に見ておきたい。</p></article>
+<h2>世界の動き</h2>
+<article class="world"><h3><a href="https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states" target="_blank" rel="noopener">トランプ大統領、AIを使った攻撃が州政府を襲う中で連邦のサイバーセキュリティ見直しを指示</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.pbs.org&sz=32" alt="" loading="lazy"><span>引用元 PBS</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><p class="summary">PBSによると、トランプ大統領はAIを悪用したサイバー攻撃が米国の州政府を相次いで襲っていることを受け、連邦政府のサイバーセキュリティ体制の見直しを命じた。今月はAnthropicやOpenAIが暗号への脅威を理由に研究アクセスを制限するなど、AIの攻撃能力をめぐる警戒が急速に高まっている。AIの安全性が研究者の議論から、行政が実際に対処する安全保障の課題に変わってきたことを示す動きだ。</p></article>
+<article class="world"><h3><a href="https://apnews.com/article/g20-trump-miami-doral-china-iran-russia-2fae2c5c166e7c91132910f8aaa9356c" target="_blank" rel="noopener">G20首脳がマイアミに集結、大型国際会議の存在意義に疑問の声</a></h3><div class="meta"><span class="badge">EN</span><a href="https://apnews.com/article/g20-trump-miami-doral-china-iran-russia-2fae2c5c166e7c91132910f8aaa9356c" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=apnews.com&sz=32" alt="" loading="lazy"><span>引用元 AP News</span></a></div><p class="summary">G20（日米中欧など主要20の国・地域が集まり、世界経済の課題を話し合う枠組み）の首脳がマイアミに向かっているが、APはこうした大規模な国際会議の存在意義そのものが問われていると報じた。英国は、貧しい国の債務問題を解決する大型合意についてトランプ大統領の支持を取り付けようとしているとGuardianが伝えている。米国が議長国としてどこまで多国間協調に関与するかは、関税や通商をめぐる今後の世界経済の流れを読む手がかりになる。</p></article>
+<div class="fb" id="fb">
+  <p>今朝のダイジェスト、どうだった？</p>
+  <div class="fb-btns">
+    <button onclick="rate(this,'good')">😊 良かった</button>
+    <button onclick="rate(this,'ok')">😐 普通</button>
+    <button onclick="rate(this,'bad')">🤔 イマイチ</button>
+  </div>
+  <textarea id="fbtext" placeholder="ひとことあれば（音声入力でもOK）"></textarea>
+  <br><button class="fb-send" onclick="sendText()">送信</button>
+  <div class="fb-done" id="fbdone"></div>
+</div>
+<footer><a href="./">過去のダイジェスト</a></footer>
+<script>
+var NTFY = "https://ntfy.sh", FB_TOPIC = "seika-news-fb-goutfsay", DATE = "2026-12-13";
+function post(payload, done) {
+  fetch(NTFY, { method: "POST",
+    body: JSON.stringify({ topic: FB_TOPIC, message: JSON.stringify(payload) }) })
+    .then(function(){ document.getElementById("fbdone").textContent = done; })
+    .catch(function(){ document.getElementById("fbdone").textContent = "送信に失敗、また後で"; });
+}
+function rate(btn, r) {
+  var btns = document.querySelectorAll(".fb-btns button");
+  for (var i = 0; i < btns.length; i++) btns[i].classList.remove("sel");
+  btn.classList.add("sel");
+  post({ date: DATE, rating: r }, "記録したよ、ありがとう");
+}
+function sendText() {
+  var t = document.getElementById("fbtext").value.trim();
+  if (!t) return;
+  post({ date: DATE, text: t }, "コメント送信したよ");
+  document.getElementById("fbtext").value = "";
+}
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
