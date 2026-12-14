@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>朝のダイジェスト 2026-12-14</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#26221c; --sub:#726a5e; --line:#e6e0d4;
+        --accent:#b3541e; --ai:#b3541e; --market:#2f6b4f; --world:#4a5a86; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1c1a16; --card:#26231e; --ink:#ece7dd; --sub:#a89e8e; --line:#3a352c;
+          --accent:#e0813f; --ai:#e0813f; --market:#6fb392; --world:#8fa3d9; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:'Noto Sans JP',sans-serif;
+       line-height:1.75; padding:24px 16px 64px; max-width:640px; margin:0 auto; }
+header { margin-bottom:24px; }
+.date { font-size:13px; color:var(--sub); letter-spacing:.08em; }
+h1 { font-size:22px; font-weight:700; margin:4px 0 8px; }
+.special { display:inline-block; background:var(--accent); color:#fff; font-size:12px;
+           font-weight:500; padding:2px 10px; border-radius:8px; margin-bottom:8px; }
+.hook { font-size:14px; color:var(--sub); border-left:3px solid var(--accent);
+        padding-left:12px; margin-top:8px; }
+.writer { font-size:12px; color:var(--sub); margin-top:8px; }
+.writer.alt { color:var(--accent); font-weight:500; }
+.fbnote { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:12px 16px; font-size:13px; color:var(--sub); margin:16px 0; }
+.market { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:6px 10px; font-size:12px; }
+.chip b { font-size:13px; }
+.up { color:#2e8b57; } .down { color:#c0392b; }
+h2 { font-size:14px; letter-spacing:.1em; color:var(--sub); margin:32px 0 12px;
+     text-transform:uppercase; }
+article { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:16px; margin-bottom:12px; border-left-width:4px; }
+article.ai { border-left-color:var(--ai); }
+article.market { border-left-color:var(--market); }
+article.world { border-left-color:var(--world); }
+article h3 { font-size:16px; font-weight:700; line-height:1.5; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:active { color:var(--accent); }
+.meta { font-size:12px; color:var(--sub); margin:4px 0 8px; display:flex; gap:8px;
+        align-items:center; flex-wrap:wrap; }
+.meta a { color:var(--sub); text-decoration:none; display:inline-flex; gap:4px;
+          align-items:center; }
+.fav { width:14px; height:14px; border-radius:3px; }
+.hero { width:100%; max-height:300px; object-fit:cover; border-radius:8px;
+        margin:8px 0; display:block; }
+.video { position:relative; padding-top:56.25%; margin:8px 0; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0;
+                border-radius:8px; }
+.twitter-tweet { margin:8px auto !important; }
+.badge { border:1px solid var(--line); border-radius:8px; padding:0 6px; font-size:11px; }
+.followup { background:var(--world); color:#fff; border:none; }
+.fire { letter-spacing:1px; }
+.summary { font-size:14px; }
+.fb { margin-top:48px; background:var(--card); border:1px solid var(--line);
+      border-radius:8px; padding:24px 16px; text-align:center; }
+.fb p { font-size:14px; margin-bottom:16px; }
+.fb-btns { display:flex; gap:8px; justify-content:center; margin-bottom:16px; }
+.fb-btns button { font-family:inherit; font-size:14px; padding:10px 14px; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+.fb-btns button.sel { border-color:var(--accent); background:var(--accent); color:#fff; }
+textarea { width:100%; min-height:72px; border:1px solid var(--line); border-radius:8px;
+  padding:10px; font-family:inherit; font-size:14px; background:var(--bg); color:var(--ink); }
+.fb-send { margin-top:8px; font-family:inherit; font-size:14px; padding:10px 24px;
+  border-radius:8px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.fb-done { color:var(--sub); font-size:13px; min-height:20px; margin-top:8px; }
+footer { margin-top:32px; text-align:center; font-size:12px; color:var(--sub); }
+footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="date">2026年12月14日（月）</div>
+  <h1>朝のダイジェスト</h1>
+  <div class="special">フィジカルAI実装特集</div>
+  <div class="hook">SOX指数が4%超上昇し日経平均も反発するなか、月曜の朝からフィジカルAIの安全認証や国産ヒューマノイド連携、中国ロボット株高とロボット関連の話題が目立つ一日だ。一方でAIによる初任給の低下データやPFNへの不正アクセスなど、普及に伴うリアルな課題も表に出てきた。今週はOracle決算や日銀会合も控えており、テックと金融の両面で動きが大きい週になりそうだ。</div>
+  <div class="writer alt">✍️ Geminiが書いた（Claudeが使えなかった）</div>
+</header>
+<div class="fbnote">📮 先週はフィードバックの登録がなかったため、今週もフィジカルAIと半導体やマクロ経済のバランスを保ちつつ、一次情報とXで語りやすい切り口を重視して選んでいる。気になるテーマや深掘りしたい領域があれば、いつでも気軽にフィードバックしてほしい。
+🎓 今週卒業した用語（フィジカルAI、自社株買い、10-Q、リーマン予想、事前学習）</div>
+<div class="market"><div class="chip"><b>S&amp;P500</b> 7,066.17 <span class="up">▲0.28%</span></div><div class="chip"><b>NASDAQ</b> 23,587.96 <span class="up">▲1.09%</span></div><div class="chip"><b>SOX</b> 9,167.84 <span class="up">▲4.24%</span></div><div class="chip"><b>日経平均</b> 58,643.6 <span class="up">▲1.87%</span></div><div class="chip"><b>ドル円</b> 161.56 <span class="up">▲0.0%</span></div></div>
+<h2>AI・ロボティクス</h2>
+<article class="ai"><h3><a href="https://finance.yahoo.com/news/lg-electronics-earns-worlds-first-023000640.html" target="_blank" rel="noopener">LGエレクトロニクス、ロボット向けAIソフトで世界初の安全基準「UL 3115」を取得</a></h3><div class="meta"><span class="badge">EN</span><a href="https://finance.yahoo.com/news/lg-electronics-earns-worlds-first-023000640.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=finance.yahoo.com&sz=32" alt="" loading="lazy"><span>引用元 Yahoo Finance</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://s.yimg.com/lo/mysterio/api/d52c1d3946ebc01db777293dcb213ea0431cb1c0e09835f6b85f6091e1413304/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnwgroup.com%2Ff168c6e179537c85d3b6ac416d3e4f42.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">LGエレクトロニクスがロボット向けAIソフトウェアにおいて、世界初となる安全基準「UL 3115」のUL認証（米国の第三者安全科学機関による製品やソフトウェアの安全性認証）を取得した。これまでフィジカルAIは現実空間で人と接する際の安全性担保が導入の大きな壁になっており、客観的な認証枠組みの整備が業界全体の課題とされてきた。今回の取得は、AIを搭載したロボットを実験室から商用現場へ広げるうえで信頼の基準が動き出したことを示している。安全規格の先行獲得が今後の法人営業やグローバル展開での差別化要因になる可能性が高く、競合メーカーの追随にも注目が集まる。</p></article>
+<article class="ai"><h3><a href="https://ai.watch.impress.co.jp/docs/news/2164415.html" target="_blank" rel="noopener">大日本印刷とアトム、国産ヒューマノイドの開発と社会実装で基本合意</a></h3><div class="meta"><span class="badge">JA</span><a href="https://ai.watch.impress.co.jp/docs/news/2164415.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=ai.watch.impress.co.jp&sz=32" alt="" loading="lazy"><span>引用元 株式会社インプレス</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://ai.watch.impress.co.jp/img/aiw/list/2164/415/02.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">大日本印刷とアトムが国産ヒューマノイドの開発と社会実装に向けて基本合意を締結し、フィジカルAI、部材、セキュリティの3領域で共創を進めると発表した。米中のスタートアップが人型ロボット開発で先行するなか、日本の大手企業が持つ部材技術やセキュリティの知見を国産機体に組み込む連携は意義が大きい。単体でハードウェアを作るだけでなく、社会実装に必要な信頼性や量産体制まで見据えて組む動きが国内でも本格化している。日本発のフィジカルAIエコシステムがどこまで実用フェーズへ近づけるか、具体的な導入事例の続報が待たれる。</p></article>
+<article class="ai"><h3><a href="https://robotstart.info/article/2026/12/14/382730.html" target="_blank" rel="noopener">Unitree、ロボット動作をAIエージェントで操る「Unitree RobotSkills」をオープンソース公開</a></h3><div class="meta"><span class="badge">JA</span><a href="https://robotstart.info/article/2026/12/14/382730.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=robotstart.info&sz=32" alt="" loading="lazy"><span>引用元 ロボスタ</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://robotstart.info/imgs/ogp_f/110703.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国のロボット大手Unitreeが、ロボットの動作をスキル単位に整理してAIエージェントから動かせるオープンソースの仕組み「Unitree RobotSkills」を展開している。ロボットの細かな制御をモジュールとして再利用できれば、開発者は現場ごとの作業手順を柔軟に組み立てやすくなり、導入のハードルが大きく下がる。安価なハードウェアで市場を席巻してきた同社が、オープンな開発基盤まで広げて開発者コミュニティを取り込もうとする戦略が鮮明だ。ソフトウェアの標準化をめぐる覇権争いが激しくなるなか、中国勢のエコシステム構築の速さは業界全体にとって見逃せない動きといえる。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/news/article/2612/14/2000003986/" target="_blank" rel="noopener">Anthropic、180カ国のClaudeユーザー約49万人を調査、要望トップは地域で二分</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/news/article/2612/14/2000003986/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003986/10014570/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Anthropicが180カ国のClaudeユーザー約49万人を対象にした大規模なAIインタビュー調査の結果を公開し、同社への要望に明確な地域差があることが分かった。北米や欧州、東アジアでは「より安全なAI」が最多だった一方、アフリカや中南米では料金の引き下げといったアクセス改善が首位となり、開発速度や労働代替への期待にも違いが見られた。AIの安全性議論が欧米中心に進む裏側で、新興国ではまず手頃に使える環境そのものが切実に求められている現実が数字で浮かび上がっている。世界展開を進めるAI企業にとって、安全対策の強化と利用コストの引き下げをどう両立させるかが今後の競争力を左右しそうだ。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/" target="_blank" rel="noopener">Preferred Networksに不正アクセス、情報漏えいの恐れで法人向けAIクラウドを停止</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/aiplus/article/ogp/2612/14/2000003998/10014617/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Preferred Networksの開発者向けシステムでアカウントが第三者に不正取得され、ソースコードや顧客情報が窃取された可能性があるとして、法人向けAIクラウド「PFCP」が停止した。国内を代表するAI開発企業の基盤サービスが止まった影響は大きく、利用企業の業務継続や情報管理体制への関心が一気に高まっている。高度なモデルや独自データが集まるAI企業はサイバー攻撃の標的になりやすく、開発環境を含めた認証管理の堅牢さがこれまで以上に問われる局面だ。企業のAI導入が進むほど、性能の高さだけでなくセキュリティ運用への信頼性がベンダー選定の決め手になっていく。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/news/article/2612/14/2000003950/" target="_blank" rel="noopener">生成AIの影響が大きい職種で初任給が11%減、米国の雇用データ分析で判明</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/news/article/2612/14/2000003950/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003950/10014452/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">スペインのナバーラ大学などの研究者らが米国の雇用データを分析した論文で、生成AIに対する曝露度（特定の技術や環境変化の影響をどれだけ受けやすいかを示す度合い）が高い職種では、ChatGPT公開後に初任給が11%減少したことが示された。中途採用の賃金低下に加えて転職の動きも鈍っており、賃金交渉の力関係が企業側へ有利に傾いている実態が報告されている。AIによる労働市場の変化が将来の推計にとどまらず、すでに入口となる若手層の待遇や人材流動性に具体的な数字として表れ始めた点は重い。今後はAIに置き換えられやすい定型業務から離れ、現場との折衝やAIを使いこなす側の役割へ軸足を移す重要性がさらに増していくだろう。</p></article>
+<h2>マーケット</h2>
+<article class="market"><h3><a href="https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-oracle-earnings-011304656.html" target="_blank" rel="noopener">Oracle決算を前に米株先物が上昇、AI投資に伴う債務懸念が試される週に</a></h3><div class="meta"><span class="badge">EN</span><a href="https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-oracle-earnings-011304656.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=finance.yahoo.com&sz=32" alt="" loading="lazy"><span>引用元 Yahoo Finance</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://s.yimg.com/lo/mysterio/api/4769d81ce62e7def67c74d217bb335c0dfcabebba9be44028b5095de2494d5c4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F3ad26c479cf7024f5ebabe537c2220de.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Oracleの決算発表を前に米国の株価指数先物が上昇しており、株式市場では巨額のAI投資に伴う債務懸念を払拭できるかが焦点となっている。生成AI向けインフラの増強には莫大な資金が要るため、投資家の関心は売上成長だけでなく、借入負担と収益回収のバランスへ移ってきた。先週は半導体株を中心に値動きが荒かっただけに、Oracleの決算が投資の持続性に安心感を与えられるかがハイテク相場全体の方向性を左右しそうだ。FANG+や半導体株を保有する投資家にとっても、今週の決算を通じたAI関連インフラ需要の確かめは重要なチェックポイントになる。</p></article>
+<article class="market"><h3><a href="https://www3.nhk.or.jp/nhkworld/news/20261214de91048/" target="_blank" rel="noopener">日銀短観、AI需要が大企業製造業の景況感を押し上げ</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www3.nhk.or.jp/nhkworld/news/20261214de91048/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www3.nhk.or.jp&sz=32" alt="" loading="lazy"><span>引用元 NHKニュース</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261214de91048_E0000271893_L.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">日本銀行が公表した日銀短観（日本銀行が四半期ごとに企業の景気判断を調査して発表する重要統計）で、AI関連の需要が大企業製造業の景況感を押し上げたことが明らかになった。世界的なAIインフラ投資の拡大が、半導体製造装置や電子部品などを強みとする日本の大手製造業の業績期待を底支えしている構図がうかがえる。堅調な企業心理は今週の日銀会合における追加利上げの議論にも影響を与えるため、為替や日本株の動向を探るうえで重要な材料だ。米国発のAIブームが国内の実体経済にも波及している点は、日本株とテック株の両方を見る投資家にとって押さえておきたいポイントといえる。</p></article>
+<article class="market"><h3><a href="https://www.tsr-net.co.jp/data/detail/1203606_1527.html" target="_blank" rel="noopener">円安進行で国内企業の47.7%が経営にマイナス、希望レート134円との差が拡大</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.tsr-net.co.jp/data/detail/1203606_1527.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.tsr-net.co.jp&sz=32" alt="" loading="lazy"><span>引用元 東京商工リサーチ</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.tsr-net.co.jp/data/detail/__icsFiles/afieldfile/2026/12/14/1214_kawase0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">東京商工リサーチの調査によると、円安の進行を「経営にマイナス」と回答した企業は47.7%に達し、企業が望む為替レートである1ドル134.0円と足元の水準との乖離が広がっている。ドル円相場は161円台で推移しており、輸出採算が改善する一部大企業とは対照的に、原材料やエネルギーの輸入コスト増に苦しむ企業が多い実態が鮮明になった。実体経済からの負担感がここまで高まると、政府や日銀に対して為替介入や金融引き締めを求める声も一段と強まりやすい。外貨建て資産を積み立てる個人投資家にとっても、急速な円高反転のリスクを意識しながら今週の金融イベントを見守る必要がある。</p></article>
+<article class="market"><h3><a href="https://www.chnfund.com/article/ARd83ec3e0-c9d4-595a-c4fb-3a2584a794a1" target="_blank" rel="noopener">中国株式市場でロボット関連セクターが大幅上昇、五洲新春がストップ高</a></h3><div class="meta"><span class="badge">中文</span><a href="https://www.chnfund.com/article/ARd83ec3e0-c9d4-595a-c4fb-3a2584a794a1" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.chnfund.com&sz=32" alt="" loading="lazy"><span>引用元 中国基金报</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">中国の株式市場でロボット関連のセクター（株式市場で同じ業種やテーマごとに企業を分類したグループ）が大幅に上昇し、関連銘柄の五洲新春がストップ高を付けた。中国では人型ロボットや産業用ロボットの量産期待が高まっており、部品メーカーを含めた関連銘柄へ投資資金が集まりやすい展開が続いている。米国のテック株だけでなく中国A株市場でもロボット関連への物色が活発なことは、フィジカルAIへの投資熱がアジア全体へ広がっている表れだ。資本市場からの資金流入が厚くなれば中国勢の開発スピードはさらに加速するため、事業面の動向とあわせて株価の熱量も追っておく価値がある。</p></article>
+<h2>世界の動き</h2>
+<article class="world"><h3><a href="https://cn.nytimes.com/business/20261214/china-us-rare-earths/" target="_blank" rel="noopener">中国によるレアアース輸出の厳格制限、世界のAI産業に脅威</a></h3><div class="meta"><span class="badge">中文</span><a href="https://cn.nytimes.com/business/20261214/china-us-rare-earths/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=cn.nytimes.com&sz=32" alt="" loading="lazy"><span>引用元 纽约时报中文网</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-articleLarge.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国がレアアース（半導体製造装置やロボット用モーターなどに欠かせない希少な金属資源の総称）の輸出を厳格に制限しており、AI産業の脅威になっているとニューヨークタイムズ中国語版が報じた。AI向け半導体やデータセンター機器、ロボットの駆動部品は重要鉱物に深く依存しているため、中国の輸出管理強化は米欧日のサプライチェーンを揺さぶる要因になる。米中の技術覇権争いが先端チップの規制だけでなく、上流の資源供給を握る側からの対抗措置へと広がっている構図がより鮮明になってきた。AIやロボティクスの成長を語るとき、ソフトウェアや計算資源だけでなく鉱物資源の調達リスクまで視野に入れる必要がある。</p></article>
+<article class="world"><h3><a href="https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/" target="_blank" rel="noopener">インド航空大手インディゴ、Microsoftのサービス障害で230便超欠航と870便遅延</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.reuters.com&sz=32" alt="" loading="lazy"><span>引用元 Reuters</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">インドの航空大手インディゴでMicrosoftのサービス障害が発生し、230便以上が欠航、870便が遅延する大規模な運航トラブルにつながった。航空ネットワークのような重要インフラが特定の巨大クラウドやITサービスに依存していると、一度の障害が社会全体へ瞬時に波及する危うさが改めて露呈している。企業のデジタル化やAI導入が進むほど、特定の基盤が単一障害点（そこが1カ所止まるだけでシステム全体が動かなくなる弱点のこと）にならないよう備える設計が欠かせない。利便性の高い大手クラウドへの集約が進む裏側で、冗長化や障害時の代替運用にどこまで投資できるかが企業の底力を分ける時代になっている。</p></article>
+<div class="fb" id="fb">
+  <p>今朝のダイジェスト、どうだった？</p>
+  <div class="fb-btns">
+    <button onclick="rate(this,'good')">😊 良かった</button>
+    <button onclick="rate(this,'ok')">😐 普通</button>
+    <button onclick="rate(this,'bad')">🤔 イマイチ</button>
+  </div>
+  <textarea id="fbtext" placeholder="ひとことあれば（音声入力でもOK）"></textarea>
+  <br><button class="fb-send" onclick="sendText()">送信</button>
+  <div class="fb-done" id="fbdone"></div>
+</div>
+<footer><a href="./">過去のダイジェスト</a></footer>
+<script>
+var NTFY = "https://ntfy.sh", FB_TOPIC = "seika-news-fb-goutfsay", DATE = "2026-12-14";
+function post(payload, done) {
+  fetch(NTFY, { method: "POST",
+    body: JSON.stringify({ topic: FB_TOPIC, message: JSON.stringify(payload) }) })
+    .then(function(){ document.getElementById("fbdone").textContent = done; })
+    .catch(function(){ document.getElementById("fbdone").textContent = "送信に失敗、また後で"; });
+}
+function rate(btn, r) {
+  var btns = document.querySelectorAll(".fb-btns button");
+  for (var i = 0; i < btns.length; i++) btns[i].classList.remove("sel");
+  btn.classList.add("sel");
+  post({ date: DATE, rating: r }, "記録したよ、ありがとう");
+}
+function sendText() {
+  var t = document.getElementById("fbtext").value.trim();
+  if (!t) return;
+  post({ date: DATE, text: t }, "コメント送信したよ");
+  document.getElementById("fbtext").value = "";
+}
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
