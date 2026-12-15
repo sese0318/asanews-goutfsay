@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>朝のダイジェスト 2026-12-15</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#26221c; --sub:#726a5e; --line:#e6e0d4;
+        --accent:#b3541e; --ai:#b3541e; --market:#2f6b4f; --world:#4a5a86; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1c1a16; --card:#26231e; --ink:#ece7dd; --sub:#a89e8e; --line:#3a352c;
+          --accent:#e0813f; --ai:#e0813f; --market:#6fb392; --world:#8fa3d9; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:'Noto Sans JP',sans-serif;
+       line-height:1.75; padding:24px 16px 64px; max-width:640px; margin:0 auto; }
+header { margin-bottom:24px; }
+.date { font-size:13px; color:var(--sub); letter-spacing:.08em; }
+h1 { font-size:22px; font-weight:700; margin:4px 0 8px; }
+.special { display:inline-block; background:var(--accent); color:#fff; font-size:12px;
+           font-weight:500; padding:2px 10px; border-radius:8px; margin-bottom:8px; }
+.hook { font-size:14px; color:var(--sub); border-left:3px solid var(--accent);
+        padding-left:12px; margin-top:8px; }
+.writer { font-size:12px; color:var(--sub); margin-top:8px; }
+.writer.alt { color:var(--accent); font-weight:500; }
+.fbnote { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:12px 16px; font-size:13px; color:var(--sub); margin:16px 0; }
+.market { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:6px 10px; font-size:12px; }
+.chip b { font-size:13px; }
+.up { color:#2e8b57; } .down { color:#c0392b; }
+h2 { font-size:14px; letter-spacing:.1em; color:var(--sub); margin:32px 0 12px;
+     text-transform:uppercase; }
+article { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:16px; margin-bottom:12px; border-left-width:4px; }
+article.ai { border-left-color:var(--ai); }
+article.market { border-left-color:var(--market); }
+article.world { border-left-color:var(--world); }
+article h3 { font-size:16px; font-weight:700; line-height:1.5; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:active { color:var(--accent); }
+.meta { font-size:12px; color:var(--sub); margin:4px 0 8px; display:flex; gap:8px;
+        align-items:center; flex-wrap:wrap; }
+.meta a { color:var(--sub); text-decoration:none; display:inline-flex; gap:4px;
+          align-items:center; }
+.fav { width:14px; height:14px; border-radius:3px; }
+.hero { width:100%; max-height:300px; object-fit:cover; border-radius:8px;
+        margin:8px 0; display:block; }
+.video { position:relative; padding-top:56.25%; margin:8px 0; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0;
+                border-radius:8px; }
+.twitter-tweet { margin:8px auto !important; }
+.badge { border:1px solid var(--line); border-radius:8px; padding:0 6px; font-size:11px; }
+.followup { background:var(--world); color:#fff; border:none; }
+.fire { letter-spacing:1px; }
+.summary { font-size:14px; }
+.fb { margin-top:48px; background:var(--card); border:1px solid var(--line);
+      border-radius:8px; padding:24px 16px; text-align:center; }
+.fb p { font-size:14px; margin-bottom:16px; }
+.fb-btns { display:flex; gap:8px; justify-content:center; margin-bottom:16px; }
+.fb-btns button { font-family:inherit; font-size:14px; padding:10px 14px; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+.fb-btns button.sel { border-color:var(--accent); background:var(--accent); color:#fff; }
+textarea { width:100%; min-height:72px; border:1px solid var(--line); border-radius:8px;
+  padding:10px; font-family:inherit; font-size:14px; background:var(--bg); color:var(--ink); }
+.fb-send { margin-top:8px; font-family:inherit; font-size:14px; padding:10px 24px;
+  border-radius:8px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.fb-done { color:var(--sub); font-size:13px; min-height:20px; margin-top:8px; }
+footer { margin-top:32px; text-align:center; font-size:12px; color:var(--sub); }
+footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="date">2026年12月15日（火）</div>
+  <h1>朝のダイジェスト</h1>
+  
+  <div class="hook">NVIDIAが米規制クリア済みのAIチップまで中国向け出荷を止めたとの報道が飛び出す一方、DeepSeekはHuawei製GPUを混ぜた新モデルを放ち、米中AI競争の緊張がまた一段上がった朝である。プロダクト面ではOpenAIの音声Mac操作「Skydive」やMetaの中国製ヒューマノイド製造観測など、画面の中からも外からもエージェント化が一気に加速している。相場はOracle好決算で半導体株がひと息つく一方、ドル円は162円台へ突入し、年末らしい荒波模様だ。</div>
+  <div class="writer alt">✍️ Geminiが書いた（Claudeが使えなかった）</div>
+</header>
+
+<div class="market"><div class="chip"><b>S&amp;P500</b> 6,950.5 <span class="down">▼0.49%</span></div><div class="chip"><b>NASDAQ</b> 23,344.98 <span class="up">▲0.16%</span></div><div class="chip"><b>SOX</b> 8,996.27 <span class="up">▲1.24%</span></div><div class="chip"><b>日経平均</b> 58,683.56 <span class="up">▲1.94%</span></div><div class="chip"><b>ドル円</b> 161.91 <span class="up">▲0.31%</span></div></div>
+<h2>AI・ロボティクス</h2>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/" target="_blank" rel="noopener">DeepSeek、「V4.1-Flash」新モデルを公開、Huawei製GPUも学習に併用</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/aiplus/article/ogp/2612/15/2000004049/10014801/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">DeepSeekが「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」を発表し、商用利用が可能なMITライセンス（著作権表示を残せば改変や商用利用をほぼ自由に認める緩やかな利用許諾のこと）でウェイトを公開した。今回のモデルではHuawei製GPUも併用して学習が行われており、RSI（AIが自らの力で学習や設計を改善し続ける再帰的自己改善のこと）に向けた能力も高まっているという。米国の輸出管理が厳しさを増すなか、中国勢が国産ハードウェアを組み込みつつフロンティアモデルの性能を伸ばしている点は見逃せない。開発者にとって実用性の高いオープンウェイトの選択肢がさらに広がり、米中AI競争の構図にも影響を与えそうだ。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004025/" target="_blank" rel="noopener">OpenAI、声でMacを操作できる「Skydive」発表、従来比で最大26倍高速に</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004025/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004025/10014738/2048" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">OpenAIが、音声やテキストの指示でMacをリアルタイムに操作できる新機能「Skydive」を発表し、ProやBusiness Premium向けに段階提供を始めた。画面のライブ映像と音声を「GPT-6.1 Terra」へ直接入力する仕組みを採ることで、従来のスクリーンショット方式に比べて最大26倍の高速応答を実現しており、Windows版も近く公開される予定だ。これまで実用化の壁だった操作の遅延が劇的に縮まれば、パソコン業務を丸ごと任せるAIエージェントの普及が一気に進みかねない。視覚情報を連続的に処理して即座に動く設計は、画面操作にとどまらずフィジカルAIの制御にも通じる重要なステップとなる。</p></article>
+<article class="ai"><h3><a href="https://theaiinsider.tech/2026/12/15/lingyi-itech-reportedly-preparing-to-manufacture-humanoid-robots-for-meta/" target="_blank" rel="noopener">中国の領益智造、Meta向けヒューマノイドロボットの製造準備か</a></h3><div class="meta"><span class="badge">EN</span><a href="https://theaiinsider.tech/2026/12/15/lingyi-itech-reportedly-preparing-to-manufacture-humanoid-robots-for-meta/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=theaiinsider.tech&sz=32" alt="" loading="lazy"><span>引用元 AI Insider</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://theaiinsider.tech/wp-content/uploads/2026/10/Meta-Logo-on-Light-Gray-Background-1.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国の領益智造（Lingyi iTech）が、Meta向けにヒューマノイドロボットを製造する準備を進めていると報じられた。同社はすでに中国国内のロボット企業とも工場での協業実績を持つなど製造現場での存在感を高めており、今回の動きが事実なら米大手テックの量産計画が具体化し始めたことになる。米国企業が自社でロボットの頭脳や基盤モデルを磨く一方、ハードウェアの製造ではアジアの厚いサプライチェーンに頼らざるを得ない現実が浮き彫りだ。地政学的な緊張が続くなかでも、フィジカルAIの量産体制を巡る米中の結びつきがどう展開するか注目が集まる。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/" target="_blank" rel="noopener">米GM、自動運転の先駆者を社長に昇格、AIとロボティクス軸の経営継承へ</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">米自動車大手のGMが、自動運転業界の先駆者として知られるスターリング・アンダーソン氏を社長に昇格させ、メアリー・バーラ会長兼CEOの直属とした。今回の人事は、次世代のCEO継承計画そのものがAIと自動運転、そしてロボティクスを中心に組み立てられていることを示している。伝統的な自動車メーカーであっても、今後は単なる車両の製造販売ではなく、自律移動とロボット技術で競う時代に入ったという危機感の表れだろう。フィジカルAI分野の人材が巨大製造業のトップ候補に据えられた動きは、業界全体の構造変化を象徴している。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/" target="_blank" rel="noopener">Claude、iOSとAndroid向けの自作ウィジェット生成に対応</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">AnthropicのClaudeが、iOSとAndroid端末向けのカスタムウィジェットをユーザーが直接作成できる機能に対応した。アプリストアへの審査や提出を経ずに端末上で動くミニアプリを手軽に作れる仕組みで、個人の用途に合わせた専用ツールをその場で生み出せるのが特徴だ。生成AIがコードを書く補助にとどまらず、スマホ上のソフトウェアそのものを個人ごとに即席で作る流れがいよいよ日常に降りてきた格好となる。既存のアプリ経済圏やストアの役割にもじわじわと変化を迫る一手として押さえておきたい。</p></article>
+<article class="ai"><h3><a href="https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261215_4992407.html" target="_blank" rel="noopener">2027年の北京亦庄ヒューマノイド半マラソン、全機の独立完走を義務化</a></h3><div class="meta"><span class="badge">中文</span><a href="https://www.beijing.gov.cn/fuwu/lqfw/gggs/202612/t20261215_4992407.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.beijing.gov.cn&sz=32" alt="" loading="lazy"><span>引用元 北京市人民政府门户网站</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.beijing.gov.cn/images/share_weixin_img_20160823.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">北京市政府の発表によると、2027年に開かれる北京亦庄のヒューマノイドロボットによるハーフマラソンで競技の難易度が引き上げられ、各ロボットに全行程の独立完走が求められることになった。単なるデモンストレーションではなく、長距離にわたる安定歩行やバッテリー持続力、故障せずに走り切る耐久性が真正面から試されるルール変更だ。中国ではこうした公開イベントが各社の技術力を誇示する場になっており、厳しい条件を課すことで業界全体の底上げを図る狙いが透けて見える。研究室の映像だけでは見えにくい実機運用の信頼性を測る指標として、来年のレースは要注目になりそうだ。</p></article>
+<h2>マーケット</h2>
+<article class="market"><h3><a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/" target="_blank" rel="noopener">NVIDIA、米輸出規制に適合する中国向けAIチップ複数種の出荷を停止か</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.reuters.com&sz=32" alt="" loading="lazy"><span>引用元 Reuters</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><p class="summary">関係者の話として、NVIDIAが現行の米国の輸出管理ルールを満たして販売が認められている複数のAIチップについて、中国向けの出荷を停止したとロイターが独占報道した。規制に抵触しない製品まで出荷を見合わせる異例の事態であり、同社を取り巻く中国ビジネスや当局対応の不透明感が一段と濃くなっている。先週の決算報告書の提出延期報道に続く悪材料は、NVIDIAの収益見通しだけでなく半導体セクター全体の投資家心理を冷やしかねない。同時に中国勢によるHuawei製チップへの切り替えやデカップリングをさらに加速させる引き金になる可能性がある。</p></article>
+<article class="market"><h3><a href="https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html" target="_blank" rel="noopener">Oracle決算が市場予想を上回り反発のきっかけに、半導体株も切り返しを探る</a></h3><div class="meta"><span class="badge">EN</span><a href="https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=finance.yahoo.com&sz=32" alt="" loading="lazy"><span>引用元 Yahoo Finance</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://s.yimg.com/lo/mysterio/api/f7328a7839bf321e11e98299ae5fbf6ff919f8368ebc9665f946ee1683286d3b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F52a8dd25-8fd5-44f7-8083-5f25331d51a0" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Oracleの決算で売上高が38%増と市場予想を上回ったことを受け、AI関連株への楽観論が戻りつつあり、売られていた半導体株も反発を探る動きを見せている。同社は2030年までのAIインフラ整備に向けた資金確保を強調しており、前日まで重荷となっていた巨額投資に伴う債務懸念がいったん和らいだ形だ。S&amp;P500が小幅に下落するなかでもSOX指数が1%超上昇するなど、市場ではAI需要の底堅さを再確認する買いが入り始めた。NVIDIA固有の悪材料がくすぶる局面だけに、クラウド側の好決算がどこまで半導体株全体を支えられるかが目先の焦点となる。</p></article>
+<article class="market"><h3><a href="https://news.yahoo.co.jp/articles/935e8bfe7c40747696956a9c251e6a5570a5a016" target="_blank" rel="noopener">円相場が一時1ドル162円台へ下落、米利上げ観測の強まりで約4カ月半ぶり円安</a></h3><div class="meta"><span class="badge">JA</span><a href="https://news.yahoo.co.jp/articles/935e8bfe7c40747696956a9c251e6a5570a5a016" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=32" alt="" loading="lazy"><span>引用元 Yahoo!ニュース</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261215-00000107-asahi-000-7-view.jpg?exp=10800" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">外国為替市場で円売りが進み、円相場は一時1ドル162円台まで下落して約4カ月半ぶりの円安水準を付けた。米国で利上げが続くとの観測が強まる一方、日銀会合を前に金利差を意識したドル買いが膨らんでおり、円高への備えも後退している。ドル建て資産や海外株の積立にとっては円換算の評価額を押し上げる追い風になる反面、輸入コストの上昇を通じた国内企業の収益圧迫が一段と懸念される水準だ。当局による為替介入への警戒感が再燃しやすく、今週の日銀の判断とあわせて値動きが荒くなる場面には注意しておきたい。</p></article>
+<h2>世界の動き</h2>
+<article class="world"><h3><a href="https://news.sina.com.cn/sx/2026-12-15/detail-inkefhin7367651.shtml" target="_blank" rel="noopener">中国の中央経済工作会議が初めて「AIと雇用」に言及、代替ではなく人間支援を強調</a></h3><div class="meta"><span class="badge">中文</span><a href="https://news.sina.com.cn/sx/2026-12-15/detail-inkefhin7367651.shtml" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=news.sina.com.cn&sz=32" alt="" loading="lazy"><span>引用元 新浪新闻_手机新浪网</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="http://n.sinaimg.cn/spider20261215/380/w1267h713/20261215/b723-c98e8f7bde75bf64b0d4d11900632ab4.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国の中央経済工作会議（中国指導部が毎年末に翌年の経済政策の大方針を決める重要会議のこと）で、初めて「AIと雇用」というテーマが取り上げられ、AIは人間を代替するのではなく人間の能力を高めるべきだとの方向性が示された。米国では生成AIの影響を受ける職種で初任給の低下が報告されるなど労働市場への懸念が強まっており、中国指導部も社会安定の観点から先手を打った格好だ。産業振興としてAIやロボットの導入を強力に推し進めつつ、雇用悪化への反発を抑え込むバランス取りが今後の政策課題になる。技術革新のスピードと雇用保護をどう両立させるかは、日本を含む各国共通の難題として議論が深まりそうだ。</p></article>
+<article class="world"><h3><a href="https://www.usnews.com/news/world/articles/2026-12-15/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine" target="_blank" rel="noopener">ロシアとウクライナ、双方500人ずつを交換する大規模な捕虜交換を実施</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.usnews.com/news/world/articles/2026-12-15/russian-delegation-arrives-in-belarus-for-pow-exchange-with-ukraine" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.usnews.com&sz=32" alt="" loading="lazy"><span>引用元 U.S. News &amp; World Report</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><p class="summary">ロシアとウクライナの両国が、それぞれ500人ずつの捕虜を交換する大規模な引き渡し手続きを進めていると明らかにした。米マイアミで開かれたG20首脳会議では西側諸国がウクライナ問題を巡ってロシアを改めて非難するなど外交の溝は深いままだが、人道面での実務交渉は途切れず続いている。過去最大規模とされる交換の進展は、戦況が長期化するなかでも双方の対話ルートが維持されていることを示す材料となる。欧州の安全保障やエネルギー市場のリスクを見極めるうえでも、停戦協議につながる兆しがあるか注視したい。</p></article>
+<div class="fb" id="fb">
+  <p>今朝のダイジェスト、どうだった？</p>
+  <div class="fb-btns">
+    <button onclick="rate(this,'good')">😊 良かった</button>
+    <button onclick="rate(this,'ok')">😐 普通</button>
+    <button onclick="rate(this,'bad')">🤔 イマイチ</button>
+  </div>
+  <textarea id="fbtext" placeholder="ひとことあれば（音声入力でもOK）"></textarea>
+  <br><button class="fb-send" onclick="sendText()">送信</button>
+  <div class="fb-done" id="fbdone"></div>
+</div>
+<footer><a href="./">過去のダイジェスト</a></footer>
+<script>
+var NTFY = "https://ntfy.sh", FB_TOPIC = "seika-news-fb-goutfsay", DATE = "2026-12-15";
+function post(payload, done) {
+  fetch(NTFY, { method: "POST",
+    body: JSON.stringify({ topic: FB_TOPIC, message: JSON.stringify(payload) }) })
+    .then(function(){ document.getElementById("fbdone").textContent = done; })
+    .catch(function(){ document.getElementById("fbdone").textContent = "送信に失敗、また後で"; });
+}
+function rate(btn, r) {
+  var btns = document.querySelectorAll(".fb-btns button");
+  for (var i = 0; i < btns.length; i++) btns[i].classList.remove("sel");
+  btn.classList.add("sel");
+  post({ date: DATE, rating: r }, "記録したよ、ありがとう");
+}
+function sendText() {
+  var t = document.getElementById("fbtext").value.trim();
+  if (!t) return;
+  post({ date: DATE, text: t }, "コメント送信したよ");
+  document.getElementById("fbtext").value = "";
+}
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
