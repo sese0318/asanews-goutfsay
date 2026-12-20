@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>朝のダイジェスト 2026-10-03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#26221c; --sub:#726a5e; --line:#e6e0d4;
+        --accent:#b3541e; --ai:#b3541e; --market:#2f6b4f; --world:#4a5a86; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1c1a16; --card:#26231e; --ink:#ece7dd; --sub:#a89e8e; --line:#3a352c;
+          --accent:#e0813f; --ai:#e0813f; --market:#6fb392; --world:#8fa3d9; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:'Noto Sans JP',sans-serif;
+       line-height:1.75; padding:24px 16px 64px; max-width:640px; margin:0 auto; }
+header { margin-bottom:24px; }
+.date { font-size:13px; color:var(--sub); letter-spacing:.08em; }
+h1 { font-size:22px; font-weight:700; margin:4px 0 8px; }
+.special { display:inline-block; background:var(--accent); color:#fff; font-size:12px;
+           font-weight:500; padding:2px 10px; border-radius:8px; margin-bottom:8px; }
+.hook { font-size:14px; color:var(--sub); border-left:3px solid var(--accent);
+        padding-left:12px; margin-top:8px; }
+.writer { font-size:12px; color:var(--sub); margin-top:8px; }
+.writer.alt { color:var(--accent); font-weight:500; }
+.fbnote { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:12px 16px; font-size:13px; color:var(--sub); margin:16px 0; }
+.market { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:6px 10px; font-size:12px; }
+.chip b { font-size:13px; }
+.up { color:#2e8b57; } .down { color:#c0392b; }
+h2 { font-size:14px; letter-spacing:.1em; color:var(--sub); margin:32px 0 12px;
+     text-transform:uppercase; }
+article { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:16px; margin-bottom:12px; border-left-width:4px; }
+article.ai { border-left-color:var(--ai); }
+article.market { border-left-color:var(--market); }
+article.world { border-left-color:var(--world); }
+article h3 { font-size:16px; font-weight:700; line-height:1.5; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:active { color:var(--accent); }
+.meta { font-size:12px; color:var(--sub); margin:4px 0 8px; display:flex; gap:8px;
+        align-items:center; flex-wrap:wrap; }
+.meta a { color:var(--sub); text-decoration:none; display:inline-flex; gap:4px;
+          align-items:center; }
+.fav { width:14px; height:14px; border-radius:3px; }
+.hero { width:100%; max-height:300px; object-fit:cover; border-radius:8px;
+        margin:8px 0; display:block; }
+.video { position:relative; padding-top:56.25%; margin:8px 0; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0;
+                border-radius:8px; }
+.twitter-tweet { margin:8px auto !important; }
+.badge { border:1px solid var(--line); border-radius:8px; padding:0 6px; font-size:11px; }
+.followup { background:var(--world); color:#fff; border:none; }
+.fire { letter-spacing:1px; }
+.summary { font-size:14px; }
+.fb { margin-top:48px; background:var(--card); border:1px solid var(--line);
+      border-radius:8px; padding:24px 16px; text-align:center; }
+.fb p { font-size:14px; margin-bottom:16px; }
+.fb-btns { display:flex; gap:8px; justify-content:center; margin-bottom:16px; }
+.fb-btns button { font-family:inherit; font-size:14px; padding:10px 14px; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+.fb-btns button.sel { border-color:var(--accent); background:var(--accent); color:#fff; }
+textarea { width:100%; min-height:72px; border:1px solid var(--line); border-radius:8px;
+  padding:10px; font-family:inherit; font-size:14px; background:var(--bg); color:var(--ink); }
+.fb-send { margin-top:8px; font-family:inherit; font-size:14px; padding:10px 24px;
+  border-radius:8px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.fb-done { color:var(--sub); font-size:13px; min-height:20px; margin-top:8px; }
+footer { margin-top:32px; text-align:center; font-size:12px; color:var(--sub); }
+footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="date">2026年10月3日（土）</div>
+  <h1>朝のダイジェスト</h1>
+  
+  <div class="hook">OpenAIが新モデルを出し、Anthropicは人材育成に1億ドル、AppleはAIエージェントに鍵をかけにいった。モデルの性能競争の外側で、人材・権限・資金という「周辺インフラ」の取り合いが一気に表に出てきた一日だ。ロボ側もFieldAIの評価額100億ドルに中国勢の家庭進出と、お金が実機に流れ込む勢いは止まらない。</div>
+  <div class="writer">✍️ Claudeが書いた</div>
+</header>
+
+<div class="market"><div class="chip"><b>S&amp;P500</b> 7,722.72 <span class="up">▲0.73%</span></div><div class="chip"><b>NASDAQ</b> 27,190.86 <span class="up">▲1.19%</span></div><div class="chip"><b>SOX</b> 13,136.67 <span class="up">▲2.4%</span></div><div class="chip"><b>日経平均</b> 68,309.46 <span class="down">▼0.94%</span></div><div class="chip"><b>ドル円</b> 157.83 <span class="down">▼0.06%</span></div></div>
+<h2>AI・ロボティクス</h2>
+<article class="ai"><h3><a href="https://openai.com/index/introducing-gpt-6-sol-and-luna/" target="_blank" rel="noopener">OpenAI、「GPT-6 Sol」と「GPT-6 Luna」を正式発表</a></h3><div class="meta"><span class="badge">EN</span><a href="https://openai.com/index/introducing-gpt-6-sol-and-luna/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=openai.com&sz=32" alt="" loading="lazy"><span>引用元 OpenAI</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><p class="summary">OpenAIが「GPT-6 Sol」と「GPT-6 Luna」の2モデルを公式に発表した。DevDayで名前が出ていたSol系統に、Lunaという新たなラインが加わった形だ。同じタイミングで、ChatGPTの全有料ユーザーの利用制限枠を日本時間10月3日午前2時にリセットすると発表している。Googleが「Gemini 4 Argon」で他社モデル超えをうたったばかりで、フロンティアモデルの主導権争いは週単位で動いている。</p></article>
+<article class="ai"><h3><a href="https://www.anthropic.com/news/claude-frontier-academy" target="_blank" rel="noopener">Anthropic、1億ドルでエンジニア1万人を育てる「Claude Frontier Academy」</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.anthropic.com/news/claude-frontier-academy" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.anthropic.com&sz=32" alt="" loading="lazy"><span>引用元 Anthropic</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.anthropic.com/api/opengraph-illustration?name=Hand%20Build&amp;amp;backgroundColor=heather" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Anthropicが「Claude Frontier Academy」を立ち上げ、1億ドルを投じて1万人のエンジニア育成を目指すと発表した。CNBCも、同社がAIエンジニア人材の育成に1億ドルを投資すると報じている。目論見書の流出で上場準備が注目されるなか、モデル性能だけでなく自社モデルを使いこなせる開発者の層を厚くする「エコシステムの陣取り合戦」に、まとまった資金を投じ始めたことを示す。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/" target="_blank" rel="noopener">Apple、macOSの「フルディスクアクセス」を厳格化 AIエージェントのリスク増大を理由に</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/10/02/apple-says-its-tightening-macos-full-disk-access-controls-due-to-new-risks-from-ai-agents/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2022/07/CMC_1580.jpg?resize=1200,800" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">AppleはmacOSのフルディスクアクセス（アプリにMac内のほぼすべてのファイルやデータを読む許可を与える設定）について、付与手順に明示的な操作や追加の制御を導入すると発表した。自律的に動くAIエージェントの能力が上がったことで、ファイル、メッセージ、メール、閲覧履歴への広いアクセス権を渡すリスクが大きくなったと警告している。背景にはMetaのAIエージェント「Muse」を巡るメッセージデータ監視の議論もあるという。OSの側がエージェント時代を前提に権限設計を見直し始めた象徴的な動きで、Hacker Newsでも議論が盛り上がっている。</p></article>
+<article class="ai"><h3><a href="https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/" target="_blank" rel="noopener">Meta、AIエージェント「Muse」と連携する自作ガジェット向けSDKを無償公開</a></h3><div class="meta"><span class="badge">EN</span><a href="https://techcrunch.com/2026/10/02/meta-wants-you-to-build-your-own-muse-gadget/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=techcrunch.com&sz=32" alt="" loading="lazy"><span>引用元 TechCrunch</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-muse-charm-getty.jpg?resize=1200,800" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Metaは、パーソナルAI「Muse」と連携するガジェットを自作できる「Muse Gadgets」を発表し、ESP32やRaspberry Pi向けのSDK（アプリや機器を作るための部品・道具一式）をGitHubでオープンソース（設計図にあたるソースコードを誰でも見て使えるよう公開すること）として公開した。自作機器や家電と連携させる専用デバイス「Muse Home Link」も、米国の有料会員向けに無償で提供する。TechCrunchは「テレビにもトースターにもMuseを入れたい」狙いだと評している。Appleがエージェントの権限を絞る一方で、Metaはエージェントを物理デバイスへ広げにいく対照的な一日になった。</p></article>
+<article class="ai"><h3><a href="https://www.tradingview.com/news/benzinga:f6d4630cd094b:0-nvidia-backed-robotics-startup-fieldai-hits-10-billion-valuation-after-700-million-raise-more-than-quadrupling-value-in-just-over-a-year-report/" target="_blank" rel="noopener">NVIDIA出資のロボットAI「FieldAI」、7億ドル調達で評価額100億ドルに</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.tradingview.com/news/benzinga:f6d4630cd094b:0-nvidia-backed-robotics-startup-fieldai-hits-10-billion-valuation-after-700-million-raise-more-than-quadrupling-value-in-just-over-a-year-report/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.tradingview.com&sz=32" alt="" loading="lazy"><span>引用元 TradingView</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://s.tradingview.com/static/images/illustrations/news-story.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">NVIDIAが出資するロボティクス・スタートアップFieldAIが7億ドルを調達し、評価額（投資家がその会社につけた値段で、会社全体の株式価値の目安）が100億ドルに達したと報じられた。約1年余りで企業価値は4倍超に膨らんだという。ロボットの「頭脳」側を担う企業への資金集中が続いており、フィジカルAIの競合・提携先を見る際のバリュエーションの相場観を更新すべきニュースだ。</p></article>
+<article class="ai"><h3><a href="https://hub.baai.ac.cn/view/58437" target="_blank" rel="noopener">中国・銀河通用（Galbot）、消費者向けロボットを7.9万元から発売</a></h3><div class="meta"><span class="badge">中文</span><a href="https://hub.baai.ac.cn/view/58437" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=hub.baai.ac.cn&sz=32" alt="" loading="lazy"><span>引用元 智源社区</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://simg.baai.ac.cn/hub-detail/0d1004e72ea2899a9d34fe9ec654f4c41791001201386.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国のロボット企業・銀河通用（Galbot）が消費者向けロボットの販売を開始し、価格は7.9万元からとされる。同じ日には36Kr Japanも、高さ40センチに折りたためる家事ロボットを2027年に発売予定の中国KNOWINが累計240億円超を調達したと報じた。研究室や工場向けが中心だった中国勢が家庭市場に値札付きで踏み込み始めており、米Featherの2万9,990ドル機などと合わせて「家庭用ロボの価格帯」が具体的な数字で見え始めている。</p></article>
+<article class="ai"><h3><a href="https://news.yahoo.co.jp/articles/c9ca80adc2fbad9b7ae61d9df2de2deba44c2cdb" target="_blank" rel="noopener">人型より「ロボット犬」で稼ぐ 中国DEEP Robotics、売上倍増見通しでIPOへ</a></h3><div class="meta"><span class="badge">JA</span><a href="https://news.yahoo.co.jp/articles/c9ca80adc2fbad9b7ae61d9df2de2deba44c2cdb" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=news.yahoo.co.jp&sz=32" alt="" loading="lazy"><span>引用元 Yahoo!ニュース</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261003-00010002-krjapan-000-1-view.jpg?exp=10800" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国の四足ロボットメーカーDEEP Robotics（雲深処科技）が、売上倍増の見通しを背景にIPOへ向かうと報じられた。見出しが示すとおり、同社はヒューマノイド（人の形をしたロボット）ではなく、ロボット犬で収益を上げているのが特徴だ。中国当局はヒューマノイド企業の上場に厳しい新基準を設けたばかりで、すでに売上が立つ四足ロボットが先に資本市場へ向かう構図は示唆的だ。「話題性の人型、稼ぐ四足」という対比はX投稿の切り口にもなる。</p></article>
+<h2>マーケット</h2>
+<article class="market"><h3><a href="https://www.reuters.com/business/wall-st-week-ahead-spiking-bond-yields-midterms-earnings-test-us-stocks-typical-2026-10-02/" target="_blank" rel="noopener">米株の「強い第4四半期」を試す3つの壁 債券利回り・中間選挙・決算</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.reuters.com/business/wall-st-week-ahead-spiking-bond-yields-midterms-earnings-test-us-stocks-typical-2026-10-02/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.reuters.com&sz=32" alt="" loading="lazy"><span>引用元 Reuters</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><p class="summary">ロイターの週間展望によると、例年強いとされる米国株の第4四半期は、急上昇する債券利回り（国債などを買ったときに得られる年あたりの利息の割合。上がると株の割安感が薄れやすい）、中間選挙（大統領任期の折り返しで行われる米議会選挙）、そして企業決算という3つの試練を迎える。10月2日のダウは注目の雇用統計を受けて上昇し、Barron&#x27;sは市場が決算シーズン（企業が3カ月ごとの業績を一斉に発表する時期）を前向きに見ていると伝えている。</p></article>
+<article class="market"><h3><a href="https://www.gaitame.com/media/entry/2026/10/03/060200" target="_blank" rel="noopener">来週のドル円予想 東京CPI上振れで日銀利上げ観測再燃も、158.50円と156.65円が分岐点</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.gaitame.com/media/entry/2026/10/03/060200" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.gaitame.com&sz=32" alt="" loading="lazy"><span>引用元 外為どっとコム</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://cdn.image.st-hatena.com/image/scale/47b0c545e679b62250f0530010395f64a60c6d88/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fguh202109%2F20250307%2F20250307151016.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">外為どっとコムの来週の為替予想は、東京CPI（東京都区部の消費者物価指数。全国分より先に出るため物価の先行指標とされる）の上振れで日銀の利上げ観測が再燃する芽があるとし、158.50円と156.65円を分岐点に挙げた。足元では原油先物の下落でドルが売られる場面もあり、NY市場の円は157円台後半で推移している。日銀の10月会合に向けた思惑が続く限り、ドル円の振れには注意が要る。</p></article>
+<article class="market"><h3><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTlfRWNuNFBkcjRyVVY3bDNtdHZWT2hUekpza3RXVkhpbFc0dThLRmlYclBtQlNDSlFqRlVKalhZeThNNjNQNlR4N1NpbzktUXoyUTh4RFI1YjdIay04cWpxbzdaOGhzWXBxYjVvZ2FBNi1WSGxNN192MFRxX0NBMXdSSmFlVWJIemZqR0ZicGJqLWVTeUZHc1MtbnNHYUY3ak80WURIenVnYjJ6WHp1cEl4Rmw?oc=5" target="_blank" rel="noopener">【続報】Broadcom向けAIチップ資金、ブラックストーンと銀行団が600億ドルを確保</a></h3><div class="meta"><span class="badge">EN</span><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQcTlfRWNuNFBkcjRyVVY3bDNtdHZWT2hUekpza3RXVkhpbFc0dThLRmlYclBtQlNDSlFqRlVKalhZeThNNjNQNlR4N1NpbzktUXoyUTh4RFI1YjdIay04cWpxbzdaOGhzWXBxYjVvZ2FBNi1WSGxNN192MFRxX0NBMXdSSmFlVWJIemZqR0ZicGJqLWVTeUZHc1MtbnNHYUY3ak80WURIenVnYjJ6WHp1cEl4Rmw?oc=5" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=news.google.com&sz=32" alt="" loading="lazy"><span>引用元 Bloomberg.com</span></a><span class="badge followup">続報</span><span class="fire" title="X投稿ネタ度">🔥</span></div><p class="summary">ブルームバーグによると、ブラックストーンと銀行団がBroadcomのAIチップ取引向けに600億ドルの資金を集めた。前日に報じられた「調達開始」から、資金が実際に積み上がった段階へ進んだ形だ。Broadcomは自社チップをリースする形でAnthropicに最大420億ドルを融資する計画で、AIインフラの資金がチップメーカーと金融機関を経由してAI企業に流れる構図がはっきりしてきた。半導体株の追い風になる一方、AI投資が借入頼みになっていく点はリスクとして意識しておきたい。</p></article>
+<h2>世界の動き</h2>
+<article class="world"><h3><a href="https://www.cnn.co.jp/world/35253206.html" target="_blank" rel="noopener">ウクライナ、前線の背後にロボットを投下 ロシア兵250人あまりが投降</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.cnn.co.jp/world/35253206.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.cnn.co.jp&sz=32" alt="" loading="lazy"><span>引用元 CNN.jp</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.cnn.co.jp/storage/2026/10/03/56ef28333f323f3b902e1a49b7fc48c2/45430061-24747122-generated-thumbnail.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">CNNによると、ウクライナ軍が前線の背後にロボットを投下する大胆な作戦を実行し、ロシア兵250人あまりが投降した。「トロイの木馬」と呼ばれる手法も使われたという。一方、NHKはロシアのドローンがキーウの主要な橋を攻撃したと報じている。無人機やロボットが戦況を直接左右する段階に入っており、日本でも人型ロボットの防衛活用研究が報じられたばかりで、フィジカルAIのデュアルユース（軍民両用）論は今後さらに避けて通れなくなる。</p></article>
+<article class="world"><h3><a href="https://www.axios.com/2026/10/02/saudis-yemen-houthis-bab-al-mandeb-strait" target="_blank" rel="noopener">サウジ、フーシ派への大規模攻勢を計画 米国は当面参加せず</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.axios.com/2026/10/02/saudis-yemen-houthis-bab-al-mandeb-strait" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.axios.com&sz=32" alt="" loading="lazy"><span>引用元 Axios</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><p class="summary">Axiosによると、サウジアラビアがイエメンの親イラン武装組織フーシ派に対する大規模な攻勢を計画しているが、米国は現時点では参加しない方針だ。ホルムズ海峡やイランを巡る緊張が続くなかでの動きで、紅海周辺の海上輸送や原油価格に波及する可能性がある。原油は為替や企業コストを通じて株式市場にも効いてくるため、中東情勢は引き続きマーケットの変動要因として押さえておきたい。</p></article>
+<div class="fb" id="fb">
+  <p>今朝のダイジェスト、どうだった？</p>
+  <div class="fb-btns">
+    <button onclick="rate(this,'good')">😊 良かった</button>
+    <button onclick="rate(this,'ok')">😐 普通</button>
+    <button onclick="rate(this,'bad')">🤔 イマイチ</button>
+  </div>
+  <textarea id="fbtext" placeholder="ひとことあれば（音声入力でもOK）"></textarea>
+  <br><button class="fb-send" onclick="sendText()">送信</button>
+  <div class="fb-done" id="fbdone"></div>
+</div>
+<footer><a href="./">過去のダイジェスト</a></footer>
+<script>
+var NTFY = "https://ntfy.sh", FB_TOPIC = "seika-news-fb-goutfsay", DATE = "2026-10-03";
+function post(payload, done) {
+  fetch(NTFY, { method: "POST",
+    body: JSON.stringify({ topic: FB_TOPIC, message: JSON.stringify(payload) }) })
+    .then(function(){ document.getElementById("fbdone").textContent = done; })
+    .catch(function(){ document.getElementById("fbdone").textContent = "送信に失敗、また後で"; });
+}
+function rate(btn, r) {
+  var btns = document.querySelectorAll(".fb-btns button");
+  for (var i = 0; i < btns.length; i++) btns[i].classList.remove("sel");
+  btn.classList.add("sel");
+  post({ date: DATE, rating: r }, "記録したよ、ありがとう");
+}
+function sendText() {
+  var t = document.getElementById("fbtext").value.trim();
+  if (!t) return;
+  post({ date: DATE, text: t }, "コメント送信したよ");
+  document.getElementById("fbtext").value = "";
+}
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
