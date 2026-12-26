@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>朝のダイジェスト 2026-12-26</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#faf8f4; --card:#ffffff; --ink:#26221c; --sub:#726a5e; --line:#e6e0d4;
+        --accent:#b3541e; --ai:#b3541e; --market:#2f6b4f; --world:#4a5a86; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1c1a16; --card:#26231e; --ink:#ece7dd; --sub:#a89e8e; --line:#3a352c;
+          --accent:#e0813f; --ai:#e0813f; --market:#6fb392; --world:#8fa3d9; }
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--ink); font-family:'Noto Sans JP',sans-serif;
+       line-height:1.75; padding:24px 16px 64px; max-width:640px; margin:0 auto; }
+header { margin-bottom:24px; }
+.date { font-size:13px; color:var(--sub); letter-spacing:.08em; }
+h1 { font-size:22px; font-weight:700; margin:4px 0 8px; }
+.special { display:inline-block; background:var(--accent); color:#fff; font-size:12px;
+           font-weight:500; padding:2px 10px; border-radius:8px; margin-bottom:8px; }
+.hook { font-size:14px; color:var(--sub); border-left:3px solid var(--accent);
+        padding-left:12px; margin-top:8px; }
+.writer { font-size:12px; color:var(--sub); margin-top:8px; }
+.writer.alt { color:var(--accent); font-weight:500; }
+.fbnote { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:12px 16px; font-size:13px; color:var(--sub); margin:16px 0; }
+.market { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+.chip { background:var(--card); border:1px solid var(--line); border-radius:8px;
+        padding:6px 10px; font-size:12px; }
+.chip b { font-size:13px; }
+.up { color:#2e8b57; } .down { color:#c0392b; }
+h2 { font-size:14px; letter-spacing:.1em; color:var(--sub); margin:32px 0 12px;
+     text-transform:uppercase; }
+article { background:var(--card); border:1px solid var(--line); border-radius:8px;
+          padding:16px; margin-bottom:12px; border-left-width:4px; }
+article.ai { border-left-color:var(--ai); }
+article.market { border-left-color:var(--market); }
+article.world { border-left-color:var(--world); }
+article h3 { font-size:16px; font-weight:700; line-height:1.5; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:active { color:var(--accent); }
+.meta { font-size:12px; color:var(--sub); margin:4px 0 8px; display:flex; gap:8px;
+        align-items:center; flex-wrap:wrap; }
+.meta a { color:var(--sub); text-decoration:none; display:inline-flex; gap:4px;
+          align-items:center; }
+.fav { width:14px; height:14px; border-radius:3px; }
+.hero { width:100%; max-height:300px; object-fit:cover; border-radius:8px;
+        margin:8px 0; display:block; }
+.video { position:relative; padding-top:56.25%; margin:8px 0; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0;
+                border-radius:8px; }
+.twitter-tweet { margin:8px auto !important; }
+.badge { border:1px solid var(--line); border-radius:8px; padding:0 6px; font-size:11px; }
+.followup { background:var(--world); color:#fff; border:none; }
+.fire { letter-spacing:1px; }
+.summary { font-size:14px; }
+.fb { margin-top:48px; background:var(--card); border:1px solid var(--line);
+      border-radius:8px; padding:24px 16px; text-align:center; }
+.fb p { font-size:14px; margin-bottom:16px; }
+.fb-btns { display:flex; gap:8px; justify-content:center; margin-bottom:16px; }
+.fb-btns button { font-family:inherit; font-size:14px; padding:10px 14px; border-radius:8px;
+  border:1px solid var(--line); background:var(--bg); color:var(--ink); cursor:pointer; }
+.fb-btns button.sel { border-color:var(--accent); background:var(--accent); color:#fff; }
+textarea { width:100%; min-height:72px; border:1px solid var(--line); border-radius:8px;
+  padding:10px; font-family:inherit; font-size:14px; background:var(--bg); color:var(--ink); }
+.fb-send { margin-top:8px; font-family:inherit; font-size:14px; padding:10px 24px;
+  border-radius:8px; border:none; background:var(--accent); color:#fff; cursor:pointer; }
+.fb-done { color:var(--sub); font-size:13px; min-height:20px; margin-top:8px; }
+footer { margin-top:32px; text-align:center; font-size:12px; color:var(--sub); }
+footer a { color:var(--sub); }
+</style>
+</head>
+<body>
+<header>
+  <div class="date">2026年12月26日（土）</div>
+  <h1>朝のダイジェスト</h1>
+  <div class="special">ヒューマノイド：バブルか量産か</div>
+  <div class="hook">クリスマス明けの土曜、市場は薄商いで静かだが、ヒューマノイド界隈は騒がしい。FTが中国市場に「バブルの兆候」と書いた同じ日に、小鵬は研究開発1000人体制へ、欧州の工場では1日16時間稼働の話が出てきた。淘汰と量産が同時に進む年末だ。</div>
+  <div class="writer">✍️ Claudeが書いた</div>
+</header>
+
+<div class="market"><div class="chip"><b>S&amp;P500</b> 7,430.93 <span class="up">▲0.71%</span></div><div class="chip"><b>NASDAQ</b> 25,187.15 <span class="up">▲0.63%</span></div><div class="chip"><b>SOX</b> 9,743.25 <span class="down">▼0.9%</span></div><div class="chip"><b>日経平均</b> 60,245.04 <span class="down">▼0.61%</span></div><div class="chip"><b>ドル円</b> 161.81 <span class="up">▲0.12%</span></div></div>
+<h2>AI・ロボティクス</h2>
+<article class="ai"><h3><a href="https://aiweekly.co/alerts/ft-says-chinas-50000-robot-humanoid-market-flashes-bubble-signs-30-firms-closed" target="_blank" rel="noopener">FT「中国の5万台規模のヒューマノイド市場にバブルの兆候」 2025年以降に30社が閉鎖</a></h3><div class="meta"><span class="badge">EN</span><a href="https://aiweekly.co/alerts/ft-says-chinas-50000-robot-humanoid-market-flashes-bubble-signs-30-firms-closed" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=aiweekly.co&sz=32" alt="" loading="lazy"><span>引用元 AI Weekly</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://aiweekly.co/sites/default/files/og-cards/alert-29333-ec4af02929.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">英FTが、5万台規模に達した中国のヒューマノイド市場にバブルの兆候が出ていると報じた。2025年以降に閉鎖した企業は30社にのぼるという。出荷台数の急増やA株でのロボット関連の急騰が続く裏で、淘汰がすでに始まっていることを示す数字だ。台数の伸びと事業としての持続性は別物であり、どの企業が実需を掴んでいるかを見分ける段階に入っている。</p></article>
+<article class="ai"><h3><a href="https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html" target="_blank" rel="noopener">AIエージェントの「逐次承認」がボトルネックに 承認なしで任せている部門は17%どまり</a></h3><div class="meta"><span class="badge">JA</span><a href="https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.itmedia.co.jp&sz=32" alt="" loading="lazy"><span>引用元 ITmedia AI+</span></a><span class="fire" title="X投稿ネタ度">🔥🔥🔥</span></div><img class="hero" src="https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news034.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">米ウォートン校などの調査によると、AIエージェントを利用する部門は3分の2に達した一方、人間の承認なしでタスクを完了させているのは17%にとどまる。調査は、人間による過剰なレビューがROI（投資対効果。かけたお金に対してどれだけ成果が返ってきたかの割合）を弱めていると指摘し、強いリターンを出す組織に共通する5つの取り組みをまとめた。導入の有無ではなく「どこまで任せるか」の設計が成果を分ける段階に来ている。安全性のための監視と効率の両立という、今年後半の大きなテーマにも直結する話だ。</p></article>
+<article class="ai"><h3><a href="https://m.21jingji.com/article/20261226/7c196b3068edd32a060200e9ba172dbe.html" target="_blank" rel="noopener">小鵬、ヒューマノイド量産へ人材を集結 来年は研究開発チームが1000人超に</a></h3><div class="meta"><span class="badge">中文</span><a href="https://m.21jingji.com/article/20261226/7c196b3068edd32a060200e9ba172dbe.html" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=m.21jingji.com&sz=32" alt="" loading="lazy"><span>引用元 21财经</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">中国EVメーカーの小鵬（XPeng）が、ヒューマノイドの量産に向けて人材を集め、来年には研究開発チームが1000人を超える見通しだと21財経が報じた。別の報道では、パワートレイン（モーターや変速機など、車を動かす動力系の部品群）部門のトップがヒューマノイド事業の専任に移るとも伝えられている。EVで培った量産と動力系の知見を、そのままロボットに振り向ける動きだ。FTがバブルを指摘する中でも、資金力のある大手は逆に投資を加速させている。</p></article>
+<article class="ai"><h3><a href="https://finance.biggo.com/news/fa912d71-76a2-41a5-ad0a-17eca82f394e" target="_blank" rel="noopener">英国製ヒューマノイド、独シェフラーの工場で「勤務」開始へ 1日16時間稼働</a></h3><div class="meta"><span class="badge">EN</span><a href="https://finance.biggo.com/news/fa912d71-76a2-41a5-ad0a-17eca82f394e" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=finance.biggo.com&sz=32" alt="" loading="lazy"><span>引用元 BigGo Finance</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://img.biggo.com/LtFs0ybdszsRYkqg2Ko-XJar3FmCMs7mSXeTVDOR31Y/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2ZhOTEyZDcxLTc2YTItNDFhNS1hZDBhLTE3ZWNhODJmMzk0ZV8xNzk4MjQzMjQ1X2RlZmF1bHQud2VicA.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">英国製のヒューマノイドが、ドイツの部品大手シェフラーの国内工場で稼働を始めると報じられた。1日16時間という稼働時間が見出しに掲げられている。デモ映像ではなく、稼働時間という現場の指標で語られる導入事例が欧州でも出てきた点が重要だ。中国勢が台数で先行する中、欧州は製造現場での実運用で存在感を示そうとしている。</p></article>
+<article class="ai"><h3><a href="https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/" target="_blank" rel="noopener">Sakana AI、NEDOのフィジカルAIモデル開発プロジェクトに採択</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.unite.ai&sz=32" alt="" loading="lazy"><span>引用元 Unite.AI</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.unite.ai/wp-content/uploads/2026/12/sakana-ai-selected-nedos-physical-ai-model-development-project.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">Sakana AIが、NEDO（新エネルギー・産業技術総合開発機構。国の研究開発資金を企業や大学に配る機関）のフィジカルAIモデル開発プロジェクトに採択された。前日には、日本の予算案で国産ロボットAIモデルへの資金が2倍超になると報じられたばかりだ。国が資金を出し、誰がモデルを作るのかという担い手の顔ぶれが見え始めた。国産の基盤モデルをめぐる競争の構図を追ううえで押さえておきたい動きだ。</p></article>
+<article class="ai"><h3><a href="https://36kr.jp/505516/" target="_blank" rel="noopener">AIが実験を設計しロボットが実行 中国「MEGAROBO」、自動化ラボで約320億円を調達</a></h3><div class="meta"><span class="badge">JA</span><a href="https://36kr.jp/505516/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=36kr.jp&sz=32" alt="" loading="lazy"><span>引用元 36Kr Japan</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://36kr.jp/uploads/2026/12/v2_edc2f736de6b4a8c9c8aafb467b4f014@5930287_oswg8007061oswg7146oswg4019_img_jpg-scaled-kr36-a505517-g1-4e7285f98473876e8a9abb01882d98c1-a9155e2e15579caf.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">中国のMEGAROBOが、実験室の作業を自動化する事業で約320億円を調達したと36Kr Japanが報じた。AIが実験を設計し、ロボットがそれを実行するという分業が同社の売りだ。ヒューマノイドに注目が集まりがちだが、研究開発の現場そのものを自動化する領域にも大型資金が流れている。フィジカルAIの用途が工場や家庭だけでなく、科学実験にも広がっていることを示す事例だ。</p></article>
+<article class="ai"><h3><a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b" target="_blank" rel="noopener">北朝鮮のハッカー、米国製AIを使って顔写真やファイル、暗号資産を窃取 WSJ報道</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.wsj.com&sz=32" alt="" loading="lazy"><span>引用元 WSJ</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">WSJが、北朝鮮のハッカーが米国製のAIを使い、顔の情報やファイル、暗号資産を盗んでいたと報じた。今週はCloudflareやMicrosoftからもAIを使ったサイバー攻撃の報告が相次いでいる。攻撃の道具が米国企業のAIであるという点は、モデル提供企業の利用監視や輸出管理の議論にも跳ね返る。AIの悪用が理論上の懸念から、国家が関与する実害の段階に移っていることを示している。</p></article>
+<h2>マーケット</h2>
+<article class="market"><h3><a href="https://news.livedoor.com/article/detail/33155332/" target="_blank" rel="noopener">来週の為替はもみ合い継続か 日銀「主な意見」とFOMC議事要旨、大納会に注目</a></h3><div class="meta"><span class="badge">JA</span><a href="https://news.livedoor.com/article/detail/33155332/" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=news.livedoor.com&sz=32" alt="" loading="lazy"><span>引用元 ライブドアニュース</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://image.news.livedoor.com/newsimage/stf/o/g/ogp_image_33155332_nva2pru8bk4j.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">来週の為替相場はもみ合いが続くとの見通しが出ている。注目材料は、日銀の「主な意見」（金融政策決定会合で各委員が述べた意見を要約した文書）と、FOMCの議事要旨（会合でどんな議論があったかをまとめた記録）だ。株式市場は大納会（その年最後の取引日）を迎える。ドル円は161円台後半で膠着しているが、年末年始は参加者が少なく、小さな材料でも値が飛びやすい点には注意が要る。</p></article>
+<article class="market"><h3><a href="https://shikiho.toyokeizai.net/news/0/968656" target="_blank" rel="noopener">「2027年の日経平均は5万円割れ、さらなるショック安も」 四季報オンラインが弱気シナリオ</a></h3><div class="meta"><span class="badge">JA</span><a href="https://shikiho.toyokeizai.net/news/0/968656" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=shikiho.toyokeizai.net&sz=32" alt="" loading="lazy"><span>引用元 四季報オンライン</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><p class="summary">四季報オンラインが、2027年の日経平均は5万円を割り込み、さらなるショック安（何かをきっかけに株価が一気に急落すること）もありうるとする見通しを掲載した。直近の日経平均は6万円台にあり、5万円割れは17%以上の下落を意味する。年末は強気の見通しが並びやすい時期だけに、逆方向のシナリオとその根拠を知っておく価値がある。テレ東BIZも米国のAI設備投資を「時限爆弾」と問う特集を出しており、AI投資の持続性への疑念が弱気論の共通項になっている。</p></article>
+<article class="market"><h3><a href="https://www.mk.co.kr/en/stock/12243148" target="_blank" rel="noopener">韓国の証券各社、来年のKOSPI見通しをひっそり引き下げ 年末は含み損が拡大</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.mk.co.kr/en/stock/12243148" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.mk.co.kr&sz=32" alt="" loading="lazy"><span>引用元 매일경제</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261224.ae94d101d8f84181bb1b7c31609f3fff_R.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">韓国の毎日経済新聞によると、年末にかけて損失が膨らむ中、証券各社が来年のKOSPI（韓国を代表する株価指数）の見通しを目立たない形で引き下げている。別の報道では、KOSPIは10月に7000から5000へ急落し、過去最高の企業業績でも下げを止められなかったと振り返られている。韓国市場は半導体の比重が大きく、AI関連の期待と失望が指数に直接表れやすい。ヒューマノイド関連のETFに個人資金が集まる一方で指数全体は沈むという、二極化した状態にある。</p></article>
+<h2>世界の動き</h2>
+<article class="world"><h3><a href="https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake" target="_blank" rel="noopener">イラン、戦闘再開なら米国のAIインフラを標的にすると警告</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.aljazeera.com&sz=32" alt="" loading="lazy"><span>引用元 Al Jazeera</span></a><span class="fire" title="X投稿ネタ度">🔥🔥</span></div><img class="hero" src="https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">イランが、戦争が再開した場合は米国のAIインフラ（データセンターなど、AIを動かすための設備）を攻撃対象にすると警告したとアルジャジーラが報じた。記事は、何が危険にさらされるのかを解説している。AI関連の設備が、石油施設や港湾と同じように国家間の脅しの材料になり始めた。巨額の設備投資が、地政学リスクにさらされる資産でもあることを意識させるニュースだ。</p></article>
+<article class="world"><h3><a href="https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations" target="_blank" rel="noopener">ロシアとウクライナの停戦が終了 双方が違反を非難も大規模攻撃はなし</a></h3><div class="meta"><span class="badge">EN</span><a href="https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations" target="_blank" rel="noopener"><img class="fav" src="https://www.google.com/s2/favicons?domain=www.theguardian.com&sz=32" alt="" loading="lazy"><span>引用元 The Guardian</span></a><span class="fire" title="X投稿ネタ度">🔥</span></div><img class="hero" src="https://i.guim.co.uk/img/media/85c261800d41cbc392c2a449ba348b02f0f92672/500_0_5000_4000/master/5000.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=ec490f41677cc253b2b5fbafb4e23361" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"><p class="summary">ロシアとウクライナの停戦期間が終了した。双方が相手の違反を非難しているものの、大規模な攻撃は起きなかったとガーディアンが報じた。ロイターによれば、米軍も停戦中に大規模な長距離攻撃は報告されていないとしている。非難の応酬はあっても停戦がおおむね守られたことは、今後の交渉の土台になりうる。ここから戦闘が再び激しくなるのか、延長や次の合意につながるのかが年末年始の焦点だ。</p></article>
+<div class="fb" id="fb">
+  <p>今朝のダイジェスト、どうだった？</p>
+  <div class="fb-btns">
+    <button onclick="rate(this,'good')">😊 良かった</button>
+    <button onclick="rate(this,'ok')">😐 普通</button>
+    <button onclick="rate(this,'bad')">🤔 イマイチ</button>
+  </div>
+  <textarea id="fbtext" placeholder="ひとことあれば（音声入力でもOK）"></textarea>
+  <br><button class="fb-send" onclick="sendText()">送信</button>
+  <div class="fb-done" id="fbdone"></div>
+</div>
+<footer><a href="./">過去のダイジェスト</a></footer>
+<script>
+var NTFY = "https://ntfy.sh", FB_TOPIC = "seika-news-fb-goutfsay", DATE = "2026-12-26";
+function post(payload, done) {
+  fetch(NTFY, { method: "POST",
+    body: JSON.stringify({ topic: FB_TOPIC, message: JSON.stringify(payload) }) })
+    .then(function(){ document.getElementById("fbdone").textContent = done; })
+    .catch(function(){ document.getElementById("fbdone").textContent = "送信に失敗、また後で"; });
+}
+function rate(btn, r) {
+  var btns = document.querySelectorAll(".fb-btns button");
+  for (var i = 0; i < btns.length; i++) btns[i].classList.remove("sel");
+  btn.classList.add("sel");
+  post({ date: DATE, rating: r }, "記録したよ、ありがとう");
+}
+function sendText() {
+  var t = document.getElementById("fbtext").value.trim();
+  if (!t) return;
+  post({ date: DATE, text: t }, "コメント送信したよ");
+  document.getElementById("fbtext").value = "";
+}
+</script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>
